@@ -41,12 +41,19 @@ class TimelineAnomaly:
     description: str
 
 
+_PROVENANCE_CONTEXT_KEYS = frozenset(
+    {"dataset", "session_id", "dialogue_id", "speaker", "turn_index"}
+)
+
+
 def _context_matches(
     fact_ctx: dict[str, str], query_ctx: Optional[dict[str, str]]
 ) -> bool:
     if not query_ctx:
         return True
     for k, v in query_ctx.items():
+        if k in _PROVENANCE_CONTEXT_KEYS:
+            continue
         fv = fact_ctx.get(k)
         if fv is not None and fv.lower() != v.lower():
             return False

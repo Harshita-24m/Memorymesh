@@ -3,7 +3,12 @@
 from memorymesh.contradiction import ContradictionEngine
 from memorymesh.decision import DecisionPolicy, PolicyWeights
 from memorymesh.engine import MemoryMesh
-from memorymesh.extractor import LLMExtractor, RuleExtractor
+from memorymesh.extractor import (
+    BaselineRuleExtractor,
+    HybridExtractor,
+    LLMExtractor,
+    RuleExtractor,
+)
 from memorymesh.graph import MemoryGraph
 from memorymesh.naive_rag import NaiveRAG
 from memorymesh.nli import NLIWrapper
@@ -27,6 +32,7 @@ from memorymesh.similarity import SimilarityEngine, normalize_entity, normalize_
 from memorymesh.trust import PredicateRegistry, TrustRegistry
 
 __all__ = [
+    "BaselineRuleExtractor",
     "ConflictReport",
     "ConflictType",
     "ContradictionEngine",
@@ -35,6 +41,7 @@ __all__ = [
     "DecisionPolicy",
     "Fact",
     "FactStatus",
+    "HybridExtractor",
     "LLMExtractor",
     "MemoryGraph",
     "MemoryMesh",

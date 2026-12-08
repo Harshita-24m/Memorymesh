@@ -1,0 +1,36 @@
+# Reproducible Experiment & Evaluation Configuration for MemoryMesh
+
+seed: 99
+
+locomo:
+  dataset_path: "data/locomo/locomo10.json"
+  split_strategy: "conversation_level"
+  # 4 train / 2 val / 4 test deterministic split using random.Random(99).shuffle(sorted_ids)
+  splits:
+    train:
+      - "conv-48"
+      - "conv-41"
+      - "conv-26"
+      - "conv-49"
+    val:
+      - "conv-44"
+      - "conv-30"
+    test:
+      - "conv-43"
+      - "conv-42"
+      - "conv-50"
+      - "conv-47"
+
+retrieval:
+  min_relevance_threshold: 0.08
+  status_weights:
+    CURRENT: 1.0
+    NEEDS_REVIEW: 0.90
+    DISPUTED: 0.75
+    HISTORICAL: 0.45
+    REJECTED: 0.0
+
+benchmarks:
+  curated_path: "data/benchmark.json"
+  synthetic_path: "data/synthetic_benchmark.json"
+  wikidata_path: "data/wikidata_sample.json"

@@ -1,0 +1,7 @@
+dataset,system,num_cases,decision_accuracy,ci95_low,ci95_high,macro_f1,contradiction_f1
+Curated (benchmark.json),MemoryMesh,72,1.0,1.0,1.0,1.0,1.0
+Curated (benchmark.json),NaiveRAG,72,0.2639,0.1667,0.375,0.0696,0.0
+Synthetic (dev split),MemoryMesh,525,1.0,1.0,1.0,1.0,1.0
+Synthetic (dev split),NaiveRAG,525,0.3333,0.2895,0.3733,0.0833,0.0
+Synthetic (test split),MemoryMesh,1575,1.0,1.0,1.0,1.0,1.0
+Synthetic (test split),NaiveRAG,1575,0.3333,0.3117,0.3543,0.0833,0.0

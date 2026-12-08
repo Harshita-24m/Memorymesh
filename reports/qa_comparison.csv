@@ -1,0 +1,7 @@
+system,split,answer_method,answerable_questions,exact_match,token_f1,answer_containment,cat1_multihop_f1,cat2_temporal_f1,cat3_opendomain_f1,cat4_singlehop_f1,adversarial_questions,no_answer_abstention_rate,adversarial_trap_avoidance,avg_latency_ms
+NaiveRAG,val,NaiveRAG top-1 turn TF-IDF chunk,204,0.0,0.0545,0.1078,0.0295,0.0051,0.0301,0.089,59,0.0,0.8814,33.573
+MemoryMesh (Baseline),val,Offline extractive/template answer formatting (no generative LLM),204,0.0,0.0208,0.0,0.014,0.0543,0.019,0.0078,59,0.661,1.0,2.316
+MemoryMesh (Improved),val,Offline extractive/template answer formatting (no generative LLM),204,0.0294,0.1408,0.0735,0.0412,0.409,0.1111,0.0548,59,0.0339,0.9661,9.006
+NaiveRAG,test,NaiveRAG top-1 turn TF-IDF chunk,685,0.0,0.0519,0.1022,0.0348,0.0114,0.025,0.0741,211,0.0,0.8294,41.1
+MemoryMesh (Baseline),test,Offline extractive/template answer formatting (no generative LLM),685,0.0,0.0368,0.0029,0.021,0.1313,0.007,0.0131,211,0.3602,0.9953,2.882
+MemoryMesh (Improved),test,Offline extractive/template answer formatting (no generative LLM),685,0.0044,0.1004,0.0409,0.0617,0.2634,0.0205,0.0662,211,0.0237,0.981,11.583

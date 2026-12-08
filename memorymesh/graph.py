@@ -154,6 +154,35 @@ class MemoryGraph:
         """Return all stored facts in insertion order."""
         return list(self._facts.values())
 
+    def stats(self) -> dict[str, Any]:
+        """Return graph node, edge, status, and integrity statistics."""
+        status_counts: dict[str, int] = {s.value: 0 for s in FactStatus}
+        for f in self._facts.values():
+            status_counts[f.status.value] = status_counts.get(f.status.value, 0) + 1
+
+        entity_nodes = [
+            n for n, d in self.graph.nodes(data=True) if d.get("kind") == "entity"
+        ]
+        value_nodes = [
+            n for n, d in self.graph.nodes(data=True) if d.get("kind") != "entity"
+        ]
+        edge_types: dict[str, int] = {}
+        for _u, _v, d in self.graph.edges(data=True):
+            et = str(d.get("edge_type", "FACT"))
+            edge_types[et] = edge_types.get(et, 0) + 1
+
+        orphan_nodes = [n for n in self.graph.nodes() if self.graph.degree(n) == 0]
+        return {
+            "total_facts": len(self._facts),
+            "status_counts": status_counts,
+            "entity_nodes": len(entity_nodes),
+            "value_nodes": len(value_nodes),
+            "total_nodes": self.graph.number_of_nodes(),
+            "total_edges": self.graph.number_of_edges(),
+            "edge_types": edge_types,
+            "orphan_nodes": len(orphan_nodes),
+        }
+
     @staticmethod
     def _context_matches(
         fact_ctx: dict[str, str], query_ctx: Optional[dict[str, str]]
@@ -161,6 +190,8 @@ class MemoryGraph:
         if not query_ctx:
             return True
         for k, v in query_ctx.items():
+            if k in {"dataset", "session_id", "dialogue_id", "speaker", "turn_index"}:
+                continue
             fv = fact_ctx.get(k)
             if fv is not None and fv.lower() != v.lower():
                 return False

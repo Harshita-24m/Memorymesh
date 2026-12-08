@@ -1,42 +1,36 @@
+"""LoCoMo full dataset ingestion verification and report script."""
 
+from __future__ import annotations
+
+from locomo_loader import format_ingestion_report, load_locomo
 from memorymesh import MemoryMesh
-from locomo_loader import load_locomo
 
-# Fresh MemoryMesh instance for a clean test
-mesh = MemoryMesh(
-    use_embeddings=True,
-    use_nli=True,
-    use_llm=True,
-)
 
-print("Starting LoCoMo ingestion...")
+def main() -> None:
+    mesh = MemoryMesh(
+        use_embeddings=True,
+        use_nli=True,
+        use_llm=True,
+    )
 
-stats = load_locomo(
-    mesh=mesh,
-    dataset_path="data/locomo/locomo10.json",
-    conversation_ids=["conv-26"],
-)
+    print("Starting full LoCoMo ingestion across all conversations...")
+    stats = load_locomo(
+        mesh=mesh,
+        dataset_path="data/locomo/locomo10.json",
+    )
 
-print("\n========== INGESTION SUMMARY ==========")
+    print("\n" + format_ingestion_report(stats))
 
-for key, value in stats.items():
-    print(f"{key}: {value}")
+    facts = mesh.graph.all_facts()
+    print(f"Total stored facts in MemoryMesh graph: {len(facts)}")
+    for fact in facts[:10]:
+        print(
+            f"  [{fact.metadata.get('conversation_id')} / {fact.metadata.get('dialogue_id')}] "
+            f"{fact.subject} | {fact.predicate} | {fact.object} "
+            f"(speaker={fact.metadata.get('speaker')}, valid_from={fact.valid_from}, "
+            f"status={fact.status.value})"
+        )
 
-facts = mesh.graph.all_facts()
 
-print("\n========== EXTRACTED FACTS ==========")
-print("Total stored facts:", len(facts))
-
-for fact in facts[:10]:
-    print("\nSubject:", fact.subject)
-    print("Predicate:", fact.predicate)
-    print("Object:", fact.object)
-    print("Speaker:", fact.context.get("speaker"))
-    print("Valid from:", fact.valid_from)
-    print("Recorded at:", fact.recorded_at)
-    print("Source:", fact.source.name)
-    print("Status:", fact.status.value)
-
-mesh.save("locomo_conv26_snapshot.json")
-
-print("\nSnapshot saved successfully.")
+if __name__ == "__main__":
+    main()

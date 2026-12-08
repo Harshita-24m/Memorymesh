@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "description": "Manually verified gold triple extraction dataset covering technical, HR, and natural conversational utterances (including negative/filler turns).",
+    "version": 1,
+    "split": "curated_gold"
+  },
+  "cases": [
+    {
+      "id": "ext_01",
+      "speaker": "Caroline",
+      "text": "I love playing guitar.",
+      "timestamp": "2023-05-08T13:56:00Z",
+      "gold_triples": [["Caroline", "likes", "playing guitar"]]
+    },
+    {
+      "id": "ext_02",
+      "speaker": "Caroline",
+      "text": "I joined a mentorship program.",
+      "timestamp": "2023-05-08T13:56:00Z",
+      "gold_triples": [["Caroline", "joined", "mentorship program"]]
+    },
+    {
+      "id": "ext_03",
+      "speaker": "Caroline",
+      "text": "I moved to New York last year.",
+      "timestamp": "2023-05-08T13:56:00Z",
+      "gold_triples": [["Caroline", "lives_in", "New York"]]
+    },
+    {
+      "id": "ext_04",
+      "speaker": "Caroline",
+      "text": "My brother works at Google.",
+      "timestamp": "2023-05-08T13:56:00Z",
+      "gold_triples": [["Caroline's brother", "works_at", "Google"]]
+    },
+    {
+      "id": "ext_05",
+      "speaker": "Caroline",
+      "text": "I prefer tea over coffee.",
+      "timestamp": "2023-05-08T13:56:00Z",
+      "gold_triples": [["Caroline", "prefers", "tea"]]
+    },
+    {
+      "id": "ext_06",
+      "speaker": "Caroline",
+      "text": "Caroline: Hey Melanie! That sounds great! Last weekend I joined a mentorship program for LGBTQ youth - it's really rewarding to help the community.",
+      "timestamp": "2023-07-17T14:31:00Z",
+      "gold_triples": [["Caroline", "joined", "mentorship program for LGBTQ youth"]]
+    },
+    {
+      "id": "ext_07",
+      "speaker": "Melanie",
+      "text": "My kids are so excited about summer break!",
+      "timestamp": "2023-05-25T13:14:00Z",
+      "gold_triples": []
+    },
+    {
+      "id": "ext_08",
+      "speaker": "Melanie",
+      "text": "It was awesome!",
+      "timestamp": "2023-05-25T13:14:00Z",
+      "gold_triples": []
+    },
+    {
+      "id": "ext_09",
+      "speaker": "Caroline",
+      "text": "Hey Mel! Good to see you! How have you been?",
+      "timestamp": "2023-05-08T13:56:00Z",
+      "gold_triples": []
+    },
+    {
+      "id": "ext_10",
+      "speaker": "Caroline",
+      "text": "I went to a LGBTQ support group yesterday and it was so powerful.",
+      "timestamp": "2023-05-08T13:56:00Z",
+      "gold_triples": [["Caroline", "attended", "LGBTQ support group"]]
+    },
+    {
+      "id": "ext_11",
+      "speaker": "Melanie",
+      "text": "I painted a lake sunrise last year.",
+      "timestamp": "2023-05-08T13:56:00Z",
+      "gold_triples": [["Melanie", "created", "lake sunrise"]]
+    },
+    {
+      "id": "ext_12",
+      "speaker": "Melanie",
+      "text": "I ran a charity race for mental health last Saturday.",
+      "timestamp": "2023-05-25T13:14:00Z",
+      "gold_triples": [["Melanie", "attended", "charity race for mental health"]]
+    },
+    {
+      "id": "ext_13",
+      "speaker": "Caroline",
+      "text": "Researching adoption agencies.",
+      "timestamp": "2023-05-25T13:14:00Z",
+      "gold_triples": [["Caroline", "plans_to", "adoption agencies"]]
+    },
+    {
+      "id": "ext_14",
+      "speaker": "Jon",
+      "text": "I started a dance studio.",
+      "timestamp": "2023-01-20T10:00:00Z",
+      "gold_triples": [["Jon", "plans_to", "dance studio"]]
+    },
+    {
+      "id": "ext_15",
+      "speaker": "Gina",
+      "text": "I lost my job at Door Dash this month.",
+      "timestamp": "2023-01-20T10:00:00Z",
+      "gold_triples": [["Gina", "stopped", "Door Dash"]]
+    },
+    {
+      "id": "ext_16",
+      "speaker": "Maria",
+      "text": "Just started doing aerial yoga, it's great.",
+      "timestamp": "2022-12-17T11:01:00Z",
+      "gold_triples": [["Maria", "does_activity", "aerial yoga"]]
+    },
+    {
+      "id": "ext_17",
+      "speaker": "John",
+      "text": "I'm doing kickboxing.",
+      "timestamp": "2022-12-17T11:01:00Z",
+      "gold_triples": [["John", "does_activity", "kickboxing"]]
+    },
+    {
+      "id": "ext_18",
+      "speaker": "Evan",
+      "text": "I got a new Prius.",
+      "timestamp": "2023-05-18T13:47:00Z",
+      "gold_triples": [["Evan", "owns", "Prius"]]
+    },
+    {
+      "id": "ext_19",
+      "speaker": "Sam",
+      "text": "I love hiking.",
+      "timestamp": "2023-05-18T13:47:00Z",
+      "gold_triples": [["Sam", "likes", "hiking"]]
+    },
+    {
+      "id": "ext_20",
+      "speaker": "Joanna",
+      "text": "I am allergic to cockroaches.",
+      "timestamp": "2023-02-01T10:00:00Z",
+      "gold_triples": [["Joanna", "allergic_to", "cockroaches"]]
+    },
+    {
+      "id": "ext_21",
+      "speaker": "Alice",
+      "text": "Alice works at Acme; Alice moved to Berlin 2 months ago.",
+      "timestamp": "2026-06-01T00:00:00Z",
+      "gold_triples": [
+        ["Alice", "works_at", "Acme"],
+        ["Alice", "lives_in", "Berlin"]
+      ]
+    },
+    {
+      "id": "ext_22",
+      "speaker": "Alice",
+      "text": "Alice knows Python.",
+      "timestamp": "2026-01-01T00:00:00Z",
+      "gold_triples": [["Alice", "knows_language", "Python"]]
+    },
+    {
+      "id": "ext_23",
+      "speaker": "Alex",
+      "text": "I don't like coffee anymore.",
+      "timestamp": "2025-05-01T00:00:00Z",
+      "gold_triples": [["Alex", "dislikes", "coffee"]]
+    },
+    {
+      "id": "ext_24",
+      "speaker": "Alex",
+      "text": "I adopted a golden retriever.",
+      "timestamp": "2025-05-01T00:00:00Z",
+      "gold_triples": [["Alex", "owns", "golden retriever"]]
+    },
+    {
+      "id": "ext_25",
+      "speaker": "Alex",
+      "text": "I graduated from Stanford.",
+      "timestamp": "2025-05-01T00:00:00Z",
+      "gold_triples": [["Alex", "education", "Stanford"]]
+    },
+    {
+      "id": "ext_26",
+      "speaker": "Alex",
+      "text": "I am a software engineer.",
+      "timestamp": "2025-05-01T00:00:00Z",
+      "gold_triples": [["Alex", "occupation", "software engineer"]]
+    },
+    {
+      "id": "ext_27",
+      "speaker": "Alex",
+      "text": "My sister lives in Seattle.",
+      "timestamp": "2025-05-01T00:00:00Z",
+      "gold_triples": [["Alex's sister", "lives_in", "Seattle"]]
+    },
+    {
+      "id": "ext_28",
+      "speaker": "Alex",
+      "text": "Wow, that's really cool! Did you have fun?",
+      "timestamp": "2025-05-01T00:00:00Z",
+      "gold_triples": []
+    },
+    {
+      "id": "ext_29",
+      "speaker": "Alex",
+      "text": "It's cool that you make desserts that work for everyone's diets.",
+      "timestamp": "2025-05-01T00:00:00Z",
+      "gold_triples": []
+    },
+    {
+      "id": "ext_30",
+      "speaker": "Alex",
+      "text": "Who knows what will happen next!",
+      "timestamp": "2025-05-01T00:00:00Z",
+      "gold_triples": []
+    },
+    {
+      "id": "ext_31",
+      "speaker": "ops",
+      "text": "Server A uses Python 3.10",
+      "timestamp": "2024-01-15T09:00:00Z",
+      "gold_triples": [["Server A", "uses_python_version", "3.10"]]
+    },
+    {
+      "id": "ext_32",
+      "speaker": "ops",
+      "text": "Server A migrated to Python 3.12",
+      "timestamp": "2026-03-01T10:00:00Z",
+      "gold_triples": [["Server A", "uses_python_version", "3.12"]]
+    },
+    {
+      "id": "ext_33",
+      "speaker": "ops",
+      "text": "Staging Server A runs Python 3.11",
+      "timestamp": "2026-03-20T14:00:00Z",
+      "gold_triples": [["Server A", "uses_python_version", "3.11"]]
+    },
+    {
+      "id": "ext_34",
+      "speaker": "ops",
+      "text": "Server A uses PostgreSQL 15",
+      "timestamp": "2026-04-10T11:00:00Z",
+      "gold_triples": [["Server A", "uses_database", "PostgreSQL 15"]]
+    },
+    {
+      "id": "ext_35",
+      "speaker": "ops",
+      "text": "Server A runs Ubuntu 22.04",
+      "timestamp": "2026-04-10T11:00:00Z",
+      "gold_triples": [["Server A", "runs_on_os", "Ubuntu 22.04"]]
+    },
+    {
+      "id": "ext_36",
+      "speaker": "ops",
+      "text": "Server A is hosted in us-east-1",
+      "timestamp": "2026-04-10T11:00:00Z",
+      "gold_triples": [["Server A", "hosted_in_region", "us-east-1"]]
+    },
+    {
+      "id": "ext_37",
+      "speaker": "ops",
+      "text": "Server A listens on port 8080",
+      "timestamp": "2026-04-10T11:00:00Z",
+      "gold_triples": [["Server A", "has_port", "8080"]]
+    },
+    {
+      "id": "ext_38",
+      "speaker": "ops",
+      "text": "Server A is owned by Platform Team",
+      "timestamp": "2026-04-10T11:00:00Z",
+      "gold_triples": [["Server A", "owned_by", "Platform Team"]]
+    },
+    {
+      "id": "ext_39",
+      "speaker": "ops",
+      "text": "App X depends on Server A",
+      "timestamp": "2026-04-10T11:00:00Z",
+      "gold_triples": [["App X", "depends_on", "Server A"]]
+    },
+    {
+      "id": "ext_40",
+      "speaker": "ops",
+      "text": "pip package fastapi installed on Server A",
+      "timestamp": "2026-04-10T11:00:00Z",
+      "gold_triples": [["Server A", "uses_package", "fastapi"]]
+    }
+  ]
+}

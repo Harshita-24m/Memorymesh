@@ -2,7 +2,7 @@
 # Each predicate defines:
 #   cardinality: "single" (only one value per subject+context at a time) or "multi"
 #   context_keys: list of context keys that isolate facts (e.g., ["env"])
-#   refinement_rule: optional rule ("version_prefix", "substring_extension", etc.)
+#   refinement_rule: optional rule ("version_prefix", "hierarchy_prefix", etc.)
 #   dependents: list of predicates that depend on changes to this predicate
 #   aliases: optional list of predicate aliases / natural language surface forms
 
@@ -90,3 +90,124 @@ predicates:
     refinement_rule: "version_prefix"
     dependents: []
     aliases: ["installed_package", "has_package"]
+
+  # --- Conversational & personal memory predicates ---
+
+  occupation:
+    cardinality: single
+    context_keys: []
+    refinement_rule: null
+    dependents: []
+    aliases: ["job", "role", "works_as", "career", "profession"]
+
+  education:
+    cardinality: multi
+    context_keys: []
+    refinement_rule: null
+    dependents: []
+    aliases: ["studies", "studying", "majoring_in", "graduated_from", "degree"]
+
+  hometown:
+    cardinality: single
+    context_keys: []
+    refinement_rule: "hierarchy_prefix"
+    dependents: []
+    aliases: ["from_place", "born_in", "grew_up_in"]
+
+  marital_status:
+    cardinality: single
+    context_keys: []
+    refinement_rule: null
+    dependents: []
+    aliases: ["relationship_status"]
+
+  likes:
+    cardinality: multi
+    context_keys: []
+    refinement_rule: null
+    dependents: []
+    aliases: ["enjoys", "loves", "fond_of", "hobby", "interested_in", "passionate_about"]
+
+  dislikes:
+    cardinality: multi
+    context_keys: []
+    refinement_rule: null
+    dependents: []
+    aliases: ["hates", "avoids", "does_not_like"]
+
+  prefers:
+    cardinality: multi
+    context_keys: []
+    refinement_rule: null
+    dependents: []
+    aliases: ["favorite", "prefers_over"]
+
+  joined:
+    cardinality: multi
+    context_keys: []
+    refinement_rule: null
+    dependents: []
+    aliases: ["became_member_of", "enrolled_in"]
+
+  attended:
+    cardinality: multi
+    context_keys: []
+    refinement_rule: null
+    dependents: []
+    aliases: ["went_to", "visited", "participated_in", "traveled_to"]
+
+  does_activity:
+    cardinality: multi
+    context_keys: []
+    refinement_rule: null
+    dependents: []
+    aliases: ["practices", "plays", "volunteers_at", "started_activity"]
+
+  plans_to:
+    cardinality: multi
+    context_keys: []
+    refinement_rule: null
+    dependents: []
+    aliases: ["wants_to", "intends_to", "hoping_to", "considering", "researching"]
+
+  owns:
+    cardinality: multi
+    context_keys: []
+    refinement_rule: null
+    dependents: []
+    aliases: ["has", "adopted", "bought", "got"]
+
+  created:
+    cardinality: multi
+    context_keys: []
+    refinement_rule: null
+    dependents: []
+    aliases: ["painted", "wrote", "made", "built", "photographed"]
+
+  allergic_to:
+    cardinality: multi
+    context_keys: []
+    refinement_rule: null
+    dependents: []
+    aliases: ["has_allergy_to"]
+
+  relationship:
+    cardinality: multi
+    context_keys: []
+    refinement_rule: null
+    dependents: []
+    aliases: ["related_to", "friends_with", "met", "knows_person"]
+
+  experienced:
+    cardinality: multi
+    context_keys: []
+    refinement_rule: null
+    dependents: []
+    aliases: ["event", "happened"]
+
+  stopped:
+    cardinality: multi
+    context_keys: []
+    refinement_rule: null
+    dependents: []
+    aliases: ["quit", "no_longer", "lost_job", "sold"]

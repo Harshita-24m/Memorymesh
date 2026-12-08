@@ -10,7 +10,12 @@ from typing import Any, Optional
 from memorymesh.contradiction import ContradictionEngine
 from memorymesh.decision import DecisionPolicy, PolicyWeights
 from memorymesh.dependency import propagate_dependencies
-from memorymesh.extractor import LLMExtractor, RuleExtractor
+from memorymesh.extractor import (
+    BaselineRuleExtractor,
+    HybridExtractor,
+    LLMExtractor,
+    RuleExtractor,
+)
 from memorymesh.graph import MemoryGraph
 from memorymesh.nli import NLIWrapper
 from memorymesh.provenance import ProvenanceLog
@@ -67,6 +72,7 @@ class MemoryMesh:
         use_embeddings: bool = True,
         use_nli: bool = True,
         use_llm: bool = True,
+        extractor: Optional[Any] = None,
     ) -> None:
         self.predicates = (
             PredicateRegistry.from_yaml(predicates_path)
@@ -92,11 +98,15 @@ class MemoryMesh:
         self.graph = MemoryGraph()
         self.provenance = ProvenanceLog()
         self.rule_extractor = RuleExtractor()
-        self.extractor: RuleExtractor | LLMExtractor = (
-            LLMExtractor(fallback=self.rule_extractor)
-            if use_llm
-            else self.rule_extractor
-        )
+        self.hybrid_extractor = HybridExtractor(rule_extractor=self.rule_extractor)
+        if extractor is not None:
+            self.extractor: Any = extractor
+        else:
+            self.extractor = (
+                LLMExtractor(fallback=self.hybrid_extractor)
+                if use_llm
+                else self.hybrid_extractor
+            )
         self.retriever = Retriever(
             similarity=self.similarity, predicates=self.predicates
         )
@@ -214,6 +224,7 @@ class MemoryMesh:
         recorded_at: Optional[datetime | str] = None,
         confidence: float = 0.85,
         context: Optional[dict[str, str]] = None,
+        metadata: Optional[dict[str, Any]] = None,
         raw_text: str = "",
         intent_historical: bool = False,
         intent_supersedes: bool = False,
@@ -242,6 +253,7 @@ class MemoryMesh:
             recorded_at=rec or src_obj.timestamp,
             confidence=confidence,
             context={k: str(v).lower() for k, v in (context or {}).items()},
+            metadata=dict(metadata or {}),
             source=src_obj,
             raw_text=raw_text or f"{subject} {predicate} {object}",
             intent_historical=intent_historical,
@@ -269,6 +281,7 @@ class MemoryMesh:
         confidence: float = 0.85,
         reference_date: Optional[datetime | str] = None,
         context: Optional[dict[str, str]] = None,
+        metadata: Optional[dict[str, Any]] = None,
     ) -> list[Decision]:
         """Extract Facts from natural language text and ingest each through the policy."""
         parsed_ts = self._parse_dt(timestamp)
@@ -297,6 +310,8 @@ class MemoryMesh:
         for fact in extracted:
             if parsed_rec is not None:
                 fact.recorded_at = parsed_rec
+            if metadata:
+                fact.metadata.update(metadata)
             decisions.append(self.add_fact(fact))
         return decisions
 

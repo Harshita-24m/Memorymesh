@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 from datetime import datetime
-from typing import Optional
+from typing import Any, Optional
 
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
@@ -22,6 +22,7 @@ class NaiveChunk:
     object: str
     timestamp: Optional[datetime] = None
     context: dict[str, str] = field(default_factory=dict)
+    metadata: dict[str, Any] = field(default_factory=dict)
 
 
 class NaiveRAG:
@@ -42,6 +43,7 @@ class NaiveRAG:
         text: str = "",
         timestamp: Optional[datetime] = None,
         context: Optional[dict[str, str]] = None,
+        metadata: Optional[dict[str, Any]] = None,
     ) -> DecisionAction:
         """Append blindly and always return COEXIST (append-only behavior)."""
         rendered = text or f"{subject} {predicate.replace('_', ' ')} {object}"
@@ -53,6 +55,7 @@ class NaiveRAG:
                 object=object,
                 timestamp=timestamp,
                 context=dict(context or {}),
+                metadata=dict(metadata or {}),
             )
         )
         return DecisionAction.COEXIST

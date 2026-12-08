@@ -1,0 +1,11 @@
+Metric,Baseline,Improved,Test Set
+Extraction Precision,0.75,0.9706,Curated Gold (40 cases)
+Extraction Recall,0.4286,0.9429,Curated Gold (40 cases)
+Extraction F1,0.5455,0.9565,Curated Gold (40 cases)
+QA Exact Match,0.0,0.0044,LoCoMo Held-out Test (Cat 1-4)
+QA Token F1,0.0368,0.1004,LoCoMo Held-out Test (Cat 1-4)
+Evidence Recall@5,0.0027,0.1366,LoCoMo Held-out Test (Cat 1-4)
+Conflict Decision Accuracy,0.3333,1.0,"Synthetic Held-out Test (1,575)"
+Conflict Macro F1,0.0833,1.0,"Synthetic Held-out Test (1,575)"
+Temporal Accuracy,0.3934,0.9953,Wikidata Temporal Stream (300 rows)
+Average Query Latency (ms),2.882,11.583,LoCoMo Held-out Test (896 QA)

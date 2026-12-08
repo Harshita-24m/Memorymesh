@@ -13,6 +13,23 @@ from memorymesh.trust import PredicateRegistry
 _NUM_TOKENS_RE = re.compile(r"\d+(?:\.\d+)*")
 
 
+_PROVENANCE_CONTEXT_KEYS = frozenset(
+    {"dataset", "session_id", "dialogue_id", "speaker", "turn_index"}
+)
+
+_ANTONYM_PREDICATE_PAIRS: dict[str, set[str]] = {
+    "likes": {"dislikes", "stopped"},
+    "dislikes": {"likes"},
+    "prefers": {"dislikes"},
+    "does_activity": {"stopped"},
+    "works_at": {"stopped"},
+    "occupation": {"stopped"},
+    "lives_in": {"stopped"},
+    "owns": {"stopped"},
+    "stopped": {"likes", "does_activity", "works_at", "occupation", "lives_in", "owns"},
+}
+
+
 def _extract_numeric_tokens(text: str) -> list[str]:
     return _NUM_TOKENS_RE.findall(text)
 
@@ -98,7 +115,10 @@ class ContradictionEngine:
     ) -> tuple[bool, list[str]]:
         """Check whether two fact contexts overlap on all configured context_keys."""
         differing: list[str] = []
-        keys_to_check = set(context_keys) | set(ctx_a.keys()) | set(ctx_b.keys())
+        keys_to_check = (
+            (set(context_keys) | set(ctx_a.keys()) | set(ctx_b.keys()))
+            - _PROVENANCE_CONTEXT_KEYS
+        )
         for key in sorted(keys_to_check):
             va = self._effective_ctx_value(ctx_a, key)
             vb = self._effective_ctx_value(ctx_b, key)
@@ -156,12 +176,14 @@ class ContradictionEngine:
         pred_cfg = self.predicates.get(cand_pred)
         cand_subj_norm = normalize_entity(candidate.subject)
 
+        antonym_preds = _ANTONYM_PREDICATE_PAIRS.get(cand_pred, set())
         matches: list[dict] = []
         for old in existing_facts:
             if old.status == FactStatus.REJECTED:
                 continue
             old_pred = self.canonicalize_predicate(old.predicate)
-            if old_pred != cand_pred:
+            is_antonym_pred = old_pred in antonym_preds
+            if old_pred != cand_pred and not is_antonym_pred:
                 continue
 
             subj_exact = normalize_entity(old.subject) == cand_subj_norm
@@ -187,6 +209,24 @@ class ContradictionEngine:
                 continue
 
             equiv, obj_sim, eq_reason = self._objects_equivalent(old.object, candidate.object)
+            if is_antonym_pred:
+                na = normalize_value(old.object)
+                nb = normalize_value(candidate.object)
+                if equiv or (na and nb and (na in nb or nb in na)):
+                    matches.append(
+                        {
+                            "fact": old,
+                            "conflict_type": ConflictType.DIRECT,
+                            "rule_score": 0.92,
+                            "subj_sim": subj_sim,
+                            "evidence": (
+                                f"Opposing polarity/cessation '{cand_pred}' contradicts '{old_pred}' "
+                                f"on '{old.subject}' for '{old.object}'"
+                            ),
+                        }
+                    )
+                continue
+
             if equiv:
                 matches.append(
                     {

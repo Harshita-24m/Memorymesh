@@ -1,0 +1,7 @@
+system,split,queries_evaluated,recall_at_1,recall_at_5,recall_at_10,precision_at_1,precision_at_5,precision_at_10,mrr,evidence_hit_rate_at_5,avg_latency_ms,stored_items,storage_bytes
+NaiveRAG,val,204,0.2567,0.4374,0.5152,0.2696,0.0941,0.0574,0.3523,0.4608,33.963,1044,144793
+MemoryMesh (Baseline),val,204,0.0108,0.0108,0.0108,0.0147,0.0147,0.0147,0.0147,0.0147,2.332,3,3013
+MemoryMesh (Improved),val,204,0.1191,0.1526,0.1779,0.1373,0.0507,0.0419,0.1572,0.1814,9.085,144,134885
+NaiveRAG,test,683,0.227,0.4372,0.5072,0.2504,0.1019,0.0608,0.3502,0.4832,40.108,2566,369818
+MemoryMesh (Baseline),test,683,0.002,0.0027,0.0027,0.0029,0.002,0.002,0.0037,0.0044,2.986,18,18828
+MemoryMesh (Improved),test,683,0.0983,0.1366,0.1451,0.1245,0.0455,0.0349,0.1431,0.1698,10.653,363,339602

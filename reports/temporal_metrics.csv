@@ -1,0 +1,4 @@
+suite,cases,accuracy,details
+Controlled Bitemporal Boundaries,8,1.0,8/8 checks
+Wikidata Stream (Current),90,0.9778,NaiveRAG=0.0889
+Wikidata Stream (As-Of),300,0.9953,NaiveRAG=0.3934

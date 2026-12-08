@@ -1,0 +1,4 @@
+extractor,dataset,num_cases,gold_triples,predicted_triples,tp,fp,fn,precision,recall,f1,exact_case_match,entity_precision,entity_recall,entity_f1,predicate_accuracy,invalid_fact_rate,unsupported_fact_rate
+BaselineRuleExtractor,curated_gold,40,35,20,15,5,20,0.75,0.4286,0.5455,0.45,0.7949,0.4493,0.5741,1.0,0.05,0.25
+RuleExtractor,curated_gold,40,35,34,33,1,2,0.9706,0.9429,0.9565,0.95,0.9851,0.9565,0.9706,1.0,0.0,0.0294
+HybridExtractor,curated_gold,40,35,34,33,1,2,0.9706,0.9429,0.9565,0.95,0.9851,0.9565,0.9706,1.0,0.0,0.0294

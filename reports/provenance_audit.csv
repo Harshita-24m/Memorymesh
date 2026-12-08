@@ -1,0 +1,3 @@
+suite,total_facts,source_attribution_rate,evidence_traceability_rate,recorded_timestamp_rate,valid_timestamp_rate,confidence_valid_rate,supersedes_integrity_rate,explainability_rate,traceability_failures_count,split
+Scenario (Server A),9,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0,
+LoCoMo (test),363,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0,test

@@ -102,6 +102,7 @@ class Fact(BaseModel):
     recorded_at: datetime = Field(default_factory=utc_now)
     confidence: float = Field(default=0.8, ge=0.0, le=1.0)
     context: dict[str, str] = Field(default_factory=dict)
+    metadata: dict[str, Any] = Field(default_factory=dict)
     source: Source
     status: FactStatus = FactStatus.CURRENT
     supersedes: Optional[str] = None
