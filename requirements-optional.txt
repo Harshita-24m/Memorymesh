@@ -1,0 +1,6 @@
+# Optional semantic similarity, NLI, and LLM extraction plugins.
+# MemoryMesh runs fully offline without these packages.
+sentence-transformers>=2.2
+transformers>=4.35
+anthropic>=0.20
+openai>=1.0

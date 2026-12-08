@@ -1,0 +1,3122 @@
+{
+  "metadata": {
+    "total_cases": 72,
+    "provenance": "Curated conflict-resolution benchmark covering 8 categories (offline, deterministic)."
+  },
+  "cases": [
+    {
+      "id": "cur_replace_01",
+      "category": "replace",
+      "existing_facts": [
+        {
+          "subject": "Server A",
+          "predicate": "uses_python_version",
+          "object": "3.10",
+          "source": {
+            "name": "doc_repo",
+            "type": "doc",
+            "timestamp": "2024-01-15T09:00:00Z"
+          },
+          "confidence": 0.9,
+          "context": {},
+          "valid_from": "2024-01-15T09:00:00Z",
+          "text": "Server A uses Python 3.10"
+        }
+      ],
+      "new_info": {
+        "subject": "Server A",
+        "predicate": "uses_python_version",
+        "object": "3.12",
+        "source": {
+          "name": "eng_slack",
+          "type": "slack",
+          "timestamp": "2026-03-01T10:00:00Z"
+        },
+        "confidence": 0.89,
+        "context": {},
+        "valid_from": "2026-03-01T10:00:00Z",
+        "intent_supersedes": true,
+        "text": "Server A migrated to Python 3.12"
+      },
+      "expected_action": "REPLACE",
+      "expected_current_answer": "3.12",
+      "expected_historical_answer": "3.10",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Server A",
+        "predicate": "uses_python_version",
+        "context": {}
+      },
+      "as_of_query": "2025-06-01T00:00:00Z"
+    },
+    {
+      "id": "cur_replace_02",
+      "category": "replace",
+      "existing_facts": [
+        {
+          "subject": "Alice",
+          "predicate": "works_at",
+          "object": "Acme",
+          "source": {
+            "name": "doc_repo",
+            "type": "doc",
+            "timestamp": "2023-05-01T09:00:00Z"
+          },
+          "confidence": 0.9,
+          "context": {},
+          "valid_from": "2023-05-01T09:00:00Z",
+          "text": "Alice works at Acme"
+        }
+      ],
+      "new_info": {
+        "subject": "Alice",
+        "predicate": "works_at",
+        "object": "Globex",
+        "source": {
+          "name": "eng_slack",
+          "type": "slack",
+          "timestamp": "2025-04-01T09:00:00Z"
+        },
+        "confidence": 0.89,
+        "context": {},
+        "valid_from": "2025-04-01T09:00:00Z",
+        "intent_supersedes": true,
+        "text": "Alice now works at Globex"
+      },
+      "expected_action": "REPLACE",
+      "expected_current_answer": "Globex",
+      "expected_historical_answer": "Acme",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Alice",
+        "predicate": "works_at",
+        "context": {}
+      },
+      "as_of_query": "2024-06-01T00:00:00Z"
+    },
+    {
+      "id": "cur_replace_03",
+      "category": "replace",
+      "existing_facts": [
+        {
+          "subject": "Alice",
+          "predicate": "lives_in",
+          "object": "Chicago",
+          "source": {
+            "name": "doc_repo",
+            "type": "doc",
+            "timestamp": "2023-05-01T09:00:00Z"
+          },
+          "confidence": 0.9,
+          "context": {},
+          "valid_from": "2023-05-01T09:00:00Z",
+          "text": "Alice lives in Chicago"
+        }
+      ],
+      "new_info": {
+        "subject": "Alice",
+        "predicate": "lives_in",
+        "object": "Berlin",
+        "source": {
+          "name": "eng_slack",
+          "type": "slack",
+          "timestamp": "2025-05-01T09:00:00Z"
+        },
+        "confidence": 0.89,
+        "context": {},
+        "valid_from": "2025-05-01T09:00:00Z",
+        "intent_supersedes": true,
+        "text": "Alice moved to Berlin"
+      },
+      "expected_action": "REPLACE",
+      "expected_current_answer": "Berlin",
+      "expected_historical_answer": "Chicago",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Alice",
+        "predicate": "lives_in",
+        "context": {}
+      },
+      "as_of_query": "2024-06-01T00:00:00Z"
+    },
+    {
+      "id": "cur_replace_04",
+      "category": "replace",
+      "existing_facts": [
+        {
+          "subject": "Gateway-1",
+          "predicate": "runs_on_os",
+          "object": "Ubuntu 20.04",
+          "source": {
+            "name": "doc_repo",
+            "type": "doc",
+            "timestamp": "2022-02-01T09:00:00Z"
+          },
+          "confidence": 0.9,
+          "context": {},
+          "valid_from": "2022-02-01T09:00:00Z",
+          "text": "Gateway-1 runs Ubuntu 20.04"
+        }
+      ],
+      "new_info": {
+        "subject": "Gateway-1",
+        "predicate": "runs_on_os",
+        "object": "Ubuntu 24.04",
+        "source": {
+          "name": "eng_slack",
+          "type": "slack",
+          "timestamp": "2025-02-01T09:00:00Z"
+        },
+        "confidence": 0.89,
+        "context": {},
+        "valid_from": "2025-02-01T09:00:00Z",
+        "intent_supersedes": true,
+        "text": "Gateway-1 upgraded to Ubuntu 24.04"
+      },
+      "expected_action": "REPLACE",
+      "expected_current_answer": "Ubuntu 24.04",
+      "expected_historical_answer": "Ubuntu 20.04",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Gateway-1",
+        "predicate": "runs_on_os",
+        "context": {}
+      },
+      "as_of_query": "2023-06-01T00:00:00Z"
+    },
+    {
+      "id": "cur_replace_05",
+      "category": "replace",
+      "existing_facts": [
+        {
+          "subject": "BillingSvc",
+          "predicate": "uses_database",
+          "object": "MySQL 8.0",
+          "source": {
+            "name": "doc_repo",
+            "type": "doc",
+            "timestamp": "2023-01-01T09:00:00Z"
+          },
+          "confidence": 0.9,
+          "context": {},
+          "valid_from": "2023-01-01T09:00:00Z",
+          "text": "BillingSvc uses MySQL 8.0"
+        }
+      ],
+      "new_info": {
+        "subject": "BillingSvc",
+        "predicate": "uses_database",
+        "object": "PostgreSQL 15",
+        "source": {
+          "name": "eng_slack",
+          "type": "slack",
+          "timestamp": "2025-03-01T09:00:00Z"
+        },
+        "confidence": 0.89,
+        "context": {},
+        "valid_from": "2025-03-01T09:00:00Z",
+        "intent_supersedes": true,
+        "text": "BillingSvc migrated to PostgreSQL 15"
+      },
+      "expected_action": "REPLACE",
+      "expected_current_answer": "PostgreSQL 15",
+      "expected_historical_answer": "MySQL 8.0",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "BillingSvc",
+        "predicate": "uses_database",
+        "context": {}
+      },
+      "as_of_query": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "cur_replace_06",
+      "category": "replace",
+      "existing_facts": [
+        {
+          "subject": "AuthSvc",
+          "predicate": "has_port",
+          "object": "8080",
+          "source": {
+            "name": "doc_repo",
+            "type": "doc",
+            "timestamp": "2023-06-01T09:00:00Z"
+          },
+          "confidence": 0.9,
+          "context": {},
+          "valid_from": "2023-06-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "AuthSvc",
+        "predicate": "has_port",
+        "object": "8443",
+        "source": {
+          "name": "eng_slack",
+          "type": "slack",
+          "timestamp": "2025-01-15T09:00:00Z"
+        },
+        "confidence": 0.89,
+        "context": {},
+        "valid_from": "2025-01-15T09:00:00Z",
+        "intent_supersedes": true
+      },
+      "expected_action": "REPLACE",
+      "expected_current_answer": "8443",
+      "expected_historical_answer": "8080",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "AuthSvc",
+        "predicate": "has_port",
+        "context": {}
+      },
+      "as_of_query": "2024-06-01T00:00:00Z"
+    },
+    {
+      "id": "cur_replace_07",
+      "category": "replace",
+      "existing_facts": [
+        {
+          "subject": "OrdersDB",
+          "predicate": "owned_by",
+          "object": "CoreInfra",
+          "source": {
+            "name": "doc_repo",
+            "type": "doc",
+            "timestamp": "2023-01-10T09:00:00Z"
+          },
+          "confidence": 0.9,
+          "context": {},
+          "valid_from": "2023-01-10T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "OrdersDB",
+        "predicate": "owned_by",
+        "object": "Payments",
+        "source": {
+          "name": "eng_slack",
+          "type": "slack",
+          "timestamp": "2025-06-01T09:00:00Z"
+        },
+        "confidence": 0.89,
+        "context": {},
+        "valid_from": "2025-06-01T09:00:00Z",
+        "intent_supersedes": true
+      },
+      "expected_action": "REPLACE",
+      "expected_current_answer": "Payments",
+      "expected_historical_answer": "CoreInfra",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "OrdersDB",
+        "predicate": "owned_by",
+        "context": {}
+      },
+      "as_of_query": "2024-06-01T00:00:00Z"
+    },
+    {
+      "id": "cur_replace_08",
+      "category": "replace",
+      "existing_facts": [
+        {
+          "subject": "CacheNode",
+          "predicate": "status",
+          "object": "active",
+          "source": {
+            "name": "doc_repo",
+            "type": "doc",
+            "timestamp": "2023-03-01T09:00:00Z"
+          },
+          "confidence": 0.9,
+          "context": {},
+          "valid_from": "2023-03-01T09:00:00Z",
+          "text": "CacheNode is active"
+        }
+      ],
+      "new_info": {
+        "subject": "CacheNode",
+        "predicate": "status",
+        "object": "deprecated",
+        "source": {
+          "name": "eng_slack",
+          "type": "slack",
+          "timestamp": "2025-07-01T09:00:00Z"
+        },
+        "confidence": 0.89,
+        "context": {},
+        "valid_from": "2025-07-01T09:00:00Z",
+        "intent_supersedes": true,
+        "text": "CacheNode is deprecated"
+      },
+      "expected_action": "REPLACE",
+      "expected_current_answer": "deprecated",
+      "expected_historical_answer": "active",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "CacheNode",
+        "predicate": "status",
+        "context": {}
+      },
+      "as_of_query": "2024-06-01T00:00:00Z"
+    },
+    {
+      "id": "cur_replace_09",
+      "category": "replace",
+      "existing_facts": [
+        {
+          "subject": "Bob",
+          "predicate": "works_at",
+          "object": "Initech",
+          "source": {
+            "name": "doc_repo",
+            "type": "doc",
+            "timestamp": "2022-09-01T09:00:00Z"
+          },
+          "confidence": 0.9,
+          "context": {},
+          "valid_from": "2022-09-01T09:00:00Z",
+          "text": "Bob works at Initech"
+        }
+      ],
+      "new_info": {
+        "subject": "Bob",
+        "predicate": "works_at",
+        "object": "Hooli",
+        "source": {
+          "name": "eng_slack",
+          "type": "slack",
+          "timestamp": "2025-08-01T09:00:00Z"
+        },
+        "confidence": 0.89,
+        "context": {},
+        "valid_from": "2025-08-01T09:00:00Z",
+        "intent_supersedes": true,
+        "text": "Bob now works at Hooli"
+      },
+      "expected_action": "REPLACE",
+      "expected_current_answer": "Hooli",
+      "expected_historical_answer": "Initech",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Bob",
+        "predicate": "works_at",
+        "context": {}
+      },
+      "as_of_query": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "cur_replace_10",
+      "category": "replace",
+      "existing_facts": [
+        {
+          "subject": "SearchAPI",
+          "predicate": "hosted_in_region",
+          "object": "us-east-1",
+          "source": {
+            "name": "doc_repo",
+            "type": "doc",
+            "timestamp": "2023-04-01T09:00:00Z"
+          },
+          "confidence": 0.9,
+          "context": {},
+          "valid_from": "2023-04-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "SearchAPI",
+        "predicate": "hosted_in_region",
+        "object": "eu-west-1",
+        "source": {
+          "name": "eng_slack",
+          "type": "slack",
+          "timestamp": "2025-09-01T09:00:00Z"
+        },
+        "confidence": 0.89,
+        "context": {},
+        "valid_from": "2025-09-01T09:00:00Z",
+        "intent_supersedes": true
+      },
+      "expected_action": "REPLACE",
+      "expected_current_answer": "eu-west-1",
+      "expected_historical_answer": "us-east-1",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "SearchAPI",
+        "predicate": "hosted_in_region",
+        "context": {}
+      },
+      "as_of_query": "2024-06-01T00:00:00Z"
+    },
+    {
+      "id": "cur_modify_01",
+      "category": "modify",
+      "existing_facts": [
+        {
+          "subject": "Server A",
+          "predicate": "uses_python_version",
+          "object": "3.12",
+          "source": {
+            "name": "ops_doc",
+            "type": "doc",
+            "timestamp": "2025-01-10T09:00:00Z"
+          },
+          "confidence": 0.88,
+          "context": {},
+          "valid_from": "2025-01-10T09:00:00Z",
+          "text": "Server A uses Python 3.12"
+        }
+      ],
+      "new_info": {
+        "subject": "Server A",
+        "predicate": "uses_python_version",
+        "object": "3.12.1",
+        "source": {
+          "name": "deploy_agent",
+          "type": "system",
+          "timestamp": "2025-03-10T09:00:00Z"
+        },
+        "confidence": 0.93,
+        "context": {},
+        "valid_from": "2025-03-10T09:00:00Z",
+        "text": "Python 3.12.1 is installed on Server A"
+      },
+      "expected_action": "MODIFY",
+      "expected_current_answer": "3.12.1",
+      "expected_historical_answer": "3.12",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Server A",
+        "predicate": "uses_python_version",
+        "context": {}
+      },
+      "as_of_query": "2025-02-01T00:00:00Z"
+    },
+    {
+      "id": "cur_modify_02",
+      "category": "modify",
+      "existing_facts": [
+        {
+          "subject": "Server B",
+          "predicate": "uses_python_version",
+          "object": "3.11",
+          "source": {
+            "name": "ops_doc",
+            "type": "doc",
+            "timestamp": "2025-01-10T09:00:00Z"
+          },
+          "confidence": 0.88,
+          "context": {},
+          "valid_from": "2025-01-10T09:00:00Z",
+          "text": "Server B uses Python 3.11"
+        }
+      ],
+      "new_info": {
+        "subject": "Server B",
+        "predicate": "uses_python_version",
+        "object": "3.11.8",
+        "source": {
+          "name": "deploy_agent",
+          "type": "system",
+          "timestamp": "2025-03-10T09:00:00Z"
+        },
+        "confidence": 0.93,
+        "context": {},
+        "valid_from": "2025-03-10T09:00:00Z",
+        "text": "Python 3.11.8 is installed on Server B"
+      },
+      "expected_action": "MODIFY",
+      "expected_current_answer": "3.11.8",
+      "expected_historical_answer": "3.11",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Server B",
+        "predicate": "uses_python_version",
+        "context": {}
+      },
+      "as_of_query": "2025-02-01T00:00:00Z"
+    },
+    {
+      "id": "cur_modify_03",
+      "category": "modify",
+      "existing_facts": [
+        {
+          "subject": "Worker-1",
+          "predicate": "uses_python_version",
+          "object": "3.10",
+          "source": {
+            "name": "ops_doc",
+            "type": "doc",
+            "timestamp": "2025-01-10T09:00:00Z"
+          },
+          "confidence": 0.88,
+          "context": {},
+          "valid_from": "2025-01-10T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Worker-1",
+        "predicate": "uses_python_version",
+        "object": "3.10.14",
+        "source": {
+          "name": "deploy_agent",
+          "type": "system",
+          "timestamp": "2025-03-10T09:00:00Z"
+        },
+        "confidence": 0.93,
+        "context": {},
+        "valid_from": "2025-03-10T09:00:00Z"
+      },
+      "expected_action": "MODIFY",
+      "expected_current_answer": "3.10.14",
+      "expected_historical_answer": "3.10",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Worker-1",
+        "predicate": "uses_python_version",
+        "context": {}
+      },
+      "as_of_query": "2025-02-01T00:00:00Z"
+    },
+    {
+      "id": "cur_modify_04",
+      "category": "modify",
+      "existing_facts": [
+        {
+          "subject": "CoreDB",
+          "predicate": "uses_database",
+          "object": "PostgreSQL 15",
+          "source": {
+            "name": "ops_doc",
+            "type": "doc",
+            "timestamp": "2025-01-10T09:00:00Z"
+          },
+          "confidence": 0.88,
+          "context": {},
+          "valid_from": "2025-01-10T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "CoreDB",
+        "predicate": "uses_database",
+        "object": "PostgreSQL 15.4",
+        "source": {
+          "name": "deploy_agent",
+          "type": "system",
+          "timestamp": "2025-03-10T09:00:00Z"
+        },
+        "confidence": 0.93,
+        "context": {},
+        "valid_from": "2025-03-10T09:00:00Z"
+      },
+      "expected_action": "MODIFY",
+      "expected_current_answer": "PostgreSQL 15.4",
+      "expected_historical_answer": "PostgreSQL 15",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "CoreDB",
+        "predicate": "uses_database",
+        "context": {}
+      },
+      "as_of_query": "2025-02-01T00:00:00Z"
+    },
+    {
+      "id": "cur_modify_05",
+      "category": "modify",
+      "existing_facts": [
+        {
+          "subject": "WebHost",
+          "predicate": "runs_on_os",
+          "object": "Ubuntu 22",
+          "source": {
+            "name": "ops_doc",
+            "type": "doc",
+            "timestamp": "2025-01-10T09:00:00Z"
+          },
+          "confidence": 0.88,
+          "context": {},
+          "valid_from": "2025-01-10T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "WebHost",
+        "predicate": "runs_on_os",
+        "object": "Ubuntu 22.04",
+        "source": {
+          "name": "deploy_agent",
+          "type": "system",
+          "timestamp": "2025-03-10T09:00:00Z"
+        },
+        "confidence": 0.93,
+        "context": {},
+        "valid_from": "2025-03-10T09:00:00Z"
+      },
+      "expected_action": "MODIFY",
+      "expected_current_answer": "Ubuntu 22.04",
+      "expected_historical_answer": "Ubuntu 22",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "WebHost",
+        "predicate": "runs_on_os",
+        "context": {}
+      },
+      "as_of_query": "2025-02-01T00:00:00Z"
+    },
+    {
+      "id": "cur_modify_06",
+      "category": "modify",
+      "existing_facts": [
+        {
+          "subject": "Edge-1",
+          "predicate": "hosted_in_region",
+          "object": "us-east",
+          "source": {
+            "name": "ops_doc",
+            "type": "doc",
+            "timestamp": "2025-01-10T09:00:00Z"
+          },
+          "confidence": 0.88,
+          "context": {},
+          "valid_from": "2025-01-10T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Edge-1",
+        "predicate": "hosted_in_region",
+        "object": "us-east-1",
+        "source": {
+          "name": "deploy_agent",
+          "type": "system",
+          "timestamp": "2025-03-10T09:00:00Z"
+        },
+        "confidence": 0.93,
+        "context": {},
+        "valid_from": "2025-03-10T09:00:00Z"
+      },
+      "expected_action": "MODIFY",
+      "expected_current_answer": "us-east-1",
+      "expected_historical_answer": "us-east",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Edge-1",
+        "predicate": "hosted_in_region",
+        "context": {}
+      },
+      "as_of_query": "2025-02-01T00:00:00Z"
+    },
+    {
+      "id": "cur_modify_07",
+      "category": "modify",
+      "existing_facts": [
+        {
+          "subject": "Edge-2",
+          "predicate": "hosted_in_region",
+          "object": "eu-west",
+          "source": {
+            "name": "ops_doc",
+            "type": "doc",
+            "timestamp": "2025-01-10T09:00:00Z"
+          },
+          "confidence": 0.88,
+          "context": {},
+          "valid_from": "2025-01-10T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Edge-2",
+        "predicate": "hosted_in_region",
+        "object": "eu-west-2",
+        "source": {
+          "name": "deploy_agent",
+          "type": "system",
+          "timestamp": "2025-03-10T09:00:00Z"
+        },
+        "confidence": 0.93,
+        "context": {},
+        "valid_from": "2025-03-10T09:00:00Z"
+      },
+      "expected_action": "MODIFY",
+      "expected_current_answer": "eu-west-2",
+      "expected_historical_answer": "eu-west",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Edge-2",
+        "predicate": "hosted_in_region",
+        "context": {}
+      },
+      "as_of_query": "2025-02-01T00:00:00Z"
+    },
+    {
+      "id": "cur_modify_08",
+      "category": "modify",
+      "existing_facts": [
+        {
+          "subject": "Edge-3",
+          "predicate": "hosted_in_region",
+          "object": "ap-south",
+          "source": {
+            "name": "ops_doc",
+            "type": "doc",
+            "timestamp": "2025-01-10T09:00:00Z"
+          },
+          "confidence": 0.88,
+          "context": {},
+          "valid_from": "2025-01-10T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Edge-3",
+        "predicate": "hosted_in_region",
+        "object": "ap-south-1",
+        "source": {
+          "name": "deploy_agent",
+          "type": "system",
+          "timestamp": "2025-03-10T09:00:00Z"
+        },
+        "confidence": 0.93,
+        "context": {},
+        "valid_from": "2025-03-10T09:00:00Z"
+      },
+      "expected_action": "MODIFY",
+      "expected_current_answer": "ap-south-1",
+      "expected_historical_answer": "ap-south",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Edge-3",
+        "predicate": "hosted_in_region",
+        "context": {}
+      },
+      "as_of_query": "2025-02-01T00:00:00Z"
+    },
+    {
+      "id": "cur_modify_09",
+      "category": "modify",
+      "existing_facts": [
+        {
+          "subject": "MLNode",
+          "predicate": "uses_python_version",
+          "object": "3.13",
+          "source": {
+            "name": "ops_doc",
+            "type": "doc",
+            "timestamp": "2025-01-10T09:00:00Z"
+          },
+          "confidence": 0.88,
+          "context": {},
+          "valid_from": "2025-01-10T09:00:00Z",
+          "text": "MLNode uses Python 3.13"
+        }
+      ],
+      "new_info": {
+        "subject": "MLNode",
+        "predicate": "uses_python_version",
+        "object": "3.13.1",
+        "source": {
+          "name": "deploy_agent",
+          "type": "system",
+          "timestamp": "2025-03-10T09:00:00Z"
+        },
+        "confidence": 0.93,
+        "context": {},
+        "valid_from": "2025-03-10T09:00:00Z",
+        "text": "Python 3.13.1 is installed on MLNode"
+      },
+      "expected_action": "MODIFY",
+      "expected_current_answer": "3.13.1",
+      "expected_historical_answer": "3.13",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "MLNode",
+        "predicate": "uses_python_version",
+        "context": {}
+      },
+      "as_of_query": "2025-02-01T00:00:00Z"
+    },
+    {
+      "id": "cur_coexist_ctx_01",
+      "category": "coexist",
+      "existing_facts": [
+        {
+          "subject": "Server A",
+          "predicate": "uses_python_version",
+          "object": "3.12",
+          "source": {
+            "name": "prod_doc",
+            "type": "doc",
+            "timestamp": "2025-01-01T09:00:00Z"
+          },
+          "confidence": 0.9,
+          "context": {
+            "env": "prod"
+          },
+          "valid_from": "2025-01-01T09:00:00Z",
+          "text": "Server A uses Python 3.12"
+        }
+      ],
+      "new_info": {
+        "subject": "Server A",
+        "predicate": "uses_python_version",
+        "object": "3.11",
+        "source": {
+          "name": "dev_email",
+          "type": "email",
+          "timestamp": "2025-02-01T09:00:00Z"
+        },
+        "confidence": 0.88,
+        "context": {
+          "env": "staging"
+        },
+        "valid_from": "2025-02-01T09:00:00Z",
+        "text": "Staging Server A runs Python 3.11"
+      },
+      "expected_action": "COEXIST",
+      "expected_current_answer": "3.12",
+      "expected_historical_answer": null,
+      "expected_contradiction": false,
+      "query": {
+        "subject": "Server A",
+        "predicate": "uses_python_version",
+        "context": {
+          "env": "prod"
+        }
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_coexist_ctx_02",
+      "category": "coexist",
+      "existing_facts": [
+        {
+          "subject": "Server B",
+          "predicate": "uses_database",
+          "object": "PostgreSQL 15",
+          "source": {
+            "name": "prod_doc",
+            "type": "doc",
+            "timestamp": "2025-01-01T09:00:00Z"
+          },
+          "confidence": 0.9,
+          "context": {
+            "env": "prod"
+          },
+          "valid_from": "2025-01-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Server B",
+        "predicate": "uses_database",
+        "object": "SQLite",
+        "source": {
+          "name": "dev_email",
+          "type": "email",
+          "timestamp": "2025-02-01T09:00:00Z"
+        },
+        "confidence": 0.88,
+        "context": {
+          "env": "dev"
+        },
+        "valid_from": "2025-02-01T09:00:00Z"
+      },
+      "expected_action": "COEXIST",
+      "expected_current_answer": "PostgreSQL 15",
+      "expected_historical_answer": null,
+      "expected_contradiction": false,
+      "query": {
+        "subject": "Server B",
+        "predicate": "uses_database",
+        "context": {
+          "env": "prod"
+        }
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_coexist_ctx_03",
+      "category": "coexist",
+      "existing_facts": [
+        {
+          "subject": "AuthAPI",
+          "predicate": "has_port",
+          "object": "443",
+          "source": {
+            "name": "prod_doc",
+            "type": "doc",
+            "timestamp": "2025-01-01T09:00:00Z"
+          },
+          "confidence": 0.9,
+          "context": {
+            "env": "prod"
+          },
+          "valid_from": "2025-01-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "AuthAPI",
+        "predicate": "has_port",
+        "object": "8080",
+        "source": {
+          "name": "dev_email",
+          "type": "email",
+          "timestamp": "2025-02-01T09:00:00Z"
+        },
+        "confidence": 0.88,
+        "context": {
+          "env": "test"
+        },
+        "valid_from": "2025-02-01T09:00:00Z"
+      },
+      "expected_action": "COEXIST",
+      "expected_current_answer": "443",
+      "expected_historical_answer": null,
+      "expected_contradiction": false,
+      "query": {
+        "subject": "AuthAPI",
+        "predicate": "has_port",
+        "context": {
+          "env": "prod"
+        }
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_coexist_ctx_04",
+      "category": "coexist",
+      "existing_facts": [
+        {
+          "subject": "BillingAPI",
+          "predicate": "hosted_in_region",
+          "object": "us-east-1",
+          "source": {
+            "name": "prod_doc",
+            "type": "doc",
+            "timestamp": "2025-01-01T09:00:00Z"
+          },
+          "confidence": 0.9,
+          "context": {
+            "env": "prod"
+          },
+          "valid_from": "2025-01-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "BillingAPI",
+        "predicate": "hosted_in_region",
+        "object": "us-west-2",
+        "source": {
+          "name": "dev_email",
+          "type": "email",
+          "timestamp": "2025-02-01T09:00:00Z"
+        },
+        "confidence": 0.88,
+        "context": {
+          "env": "staging"
+        },
+        "valid_from": "2025-02-01T09:00:00Z"
+      },
+      "expected_action": "COEXIST",
+      "expected_current_answer": "us-east-1",
+      "expected_historical_answer": null,
+      "expected_contradiction": false,
+      "query": {
+        "subject": "BillingAPI",
+        "predicate": "hosted_in_region",
+        "context": {
+          "env": "prod"
+        }
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_coexist_ctx_05",
+      "category": "coexist",
+      "existing_facts": [
+        {
+          "subject": "Worker-2",
+          "predicate": "runs_on_os",
+          "object": "Ubuntu 22.04",
+          "source": {
+            "name": "prod_doc",
+            "type": "doc",
+            "timestamp": "2025-01-01T09:00:00Z"
+          },
+          "confidence": 0.9,
+          "context": {
+            "env": "prod"
+          },
+          "valid_from": "2025-01-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Worker-2",
+        "predicate": "runs_on_os",
+        "object": "Alpine 3.19",
+        "source": {
+          "name": "dev_email",
+          "type": "email",
+          "timestamp": "2025-02-01T09:00:00Z"
+        },
+        "confidence": 0.88,
+        "context": {
+          "env": "dev"
+        },
+        "valid_from": "2025-02-01T09:00:00Z"
+      },
+      "expected_action": "COEXIST",
+      "expected_current_answer": "Ubuntu 22.04",
+      "expected_historical_answer": null,
+      "expected_contradiction": false,
+      "query": {
+        "subject": "Worker-2",
+        "predicate": "runs_on_os",
+        "context": {
+          "env": "prod"
+        }
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_coexist_ctx_06",
+      "category": "coexist",
+      "existing_facts": [
+        {
+          "subject": "Alice",
+          "predicate": "works_at",
+          "object": "Acme",
+          "source": {
+            "name": "prod_doc",
+            "type": "doc",
+            "timestamp": "2025-01-01T09:00:00Z"
+          },
+          "confidence": 0.9,
+          "context": {
+            "role_type": "full_time"
+          },
+          "valid_from": "2025-01-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Alice",
+        "predicate": "works_at",
+        "object": "OpenSourceLab",
+        "source": {
+          "name": "dev_email",
+          "type": "email",
+          "timestamp": "2025-02-01T09:00:00Z"
+        },
+        "confidence": 0.88,
+        "context": {
+          "role_type": "advisor"
+        },
+        "valid_from": "2025-02-01T09:00:00Z"
+      },
+      "expected_action": "COEXIST",
+      "expected_current_answer": "Acme",
+      "expected_historical_answer": null,
+      "expected_contradiction": false,
+      "query": {
+        "subject": "Alice",
+        "predicate": "works_at",
+        "context": {
+          "role_type": "full_time"
+        }
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_coexist_multi_01",
+      "category": "coexist",
+      "existing_facts": [
+        {
+          "subject": "Alice",
+          "predicate": "knows_language",
+          "object": "Python",
+          "source": {
+            "name": "doc",
+            "type": "doc",
+            "timestamp": "2025-01-01T09:00:00Z"
+          },
+          "confidence": 0.9,
+          "context": {},
+          "valid_from": "2025-01-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Alice",
+        "predicate": "knows_language",
+        "object": "Rust",
+        "source": {
+          "name": "doc",
+          "type": "doc",
+          "timestamp": "2025-02-01T09:00:00Z"
+        },
+        "confidence": 0.9,
+        "context": {},
+        "valid_from": "2025-02-01T09:00:00Z"
+      },
+      "expected_action": "COEXIST",
+      "expected_current_answer": "Python",
+      "expected_historical_answer": null,
+      "expected_contradiction": false,
+      "query": {
+        "subject": "Alice",
+        "predicate": "knows_language",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_coexist_multi_02",
+      "category": "coexist",
+      "existing_facts": [
+        {
+          "subject": "Bob",
+          "predicate": "knows_language",
+          "object": "Go",
+          "source": {
+            "name": "doc",
+            "type": "doc",
+            "timestamp": "2025-01-01T09:00:00Z"
+          },
+          "confidence": 0.9,
+          "context": {},
+          "valid_from": "2025-01-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Bob",
+        "predicate": "knows_language",
+        "object": "TypeScript",
+        "source": {
+          "name": "doc",
+          "type": "doc",
+          "timestamp": "2025-02-01T09:00:00Z"
+        },
+        "confidence": 0.9,
+        "context": {},
+        "valid_from": "2025-02-01T09:00:00Z"
+      },
+      "expected_action": "COEXIST",
+      "expected_current_answer": "Go",
+      "expected_historical_answer": null,
+      "expected_contradiction": false,
+      "query": {
+        "subject": "Bob",
+        "predicate": "knows_language",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_coexist_multi_03",
+      "category": "coexist",
+      "existing_facts": [
+        {
+          "subject": "App X",
+          "predicate": "depends_on",
+          "object": "Server A",
+          "source": {
+            "name": "doc",
+            "type": "doc",
+            "timestamp": "2025-01-01T09:00:00Z"
+          },
+          "confidence": 0.9,
+          "context": {},
+          "valid_from": "2025-01-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "App X",
+        "predicate": "depends_on",
+        "object": "CoreDB",
+        "source": {
+          "name": "doc",
+          "type": "doc",
+          "timestamp": "2025-02-01T09:00:00Z"
+        },
+        "confidence": 0.9,
+        "context": {},
+        "valid_from": "2025-02-01T09:00:00Z"
+      },
+      "expected_action": "COEXIST",
+      "expected_current_answer": "Server A",
+      "expected_historical_answer": null,
+      "expected_contradiction": false,
+      "query": {
+        "subject": "App X",
+        "predicate": "depends_on",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_coexist_multi_04",
+      "category": "coexist",
+      "existing_facts": [
+        {
+          "subject": "Gateway-1",
+          "predicate": "uses_package",
+          "object": "fastapi 0.115",
+          "source": {
+            "name": "doc",
+            "type": "doc",
+            "timestamp": "2025-01-01T09:00:00Z"
+          },
+          "confidence": 0.9,
+          "context": {},
+          "valid_from": "2025-01-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Gateway-1",
+        "predicate": "uses_package",
+        "object": "pydantic 2.10",
+        "source": {
+          "name": "doc",
+          "type": "doc",
+          "timestamp": "2025-02-01T09:00:00Z"
+        },
+        "confidence": 0.9,
+        "context": {},
+        "valid_from": "2025-02-01T09:00:00Z"
+      },
+      "expected_action": "COEXIST",
+      "expected_current_answer": "fastapi 0.115",
+      "expected_historical_answer": null,
+      "expected_contradiction": false,
+      "query": {
+        "subject": "Gateway-1",
+        "predicate": "uses_package",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_reject_01",
+      "category": "reject",
+      "existing_facts": [
+        {
+          "subject": "Server A",
+          "predicate": "uses_python_version",
+          "object": "3.12",
+          "source": {
+            "name": "official_system",
+            "type": "system",
+            "timestamp": "2025-03-01T09:00:00Z"
+          },
+          "confidence": 0.95,
+          "context": {},
+          "valid_from": "2025-03-01T09:00:00Z",
+          "text": "Server A uses Python 3.12"
+        }
+      ],
+      "new_info": {
+        "subject": "Server A",
+        "predicate": "uses_python_version",
+        "object": "3.9",
+        "source": {
+          "name": "anon_forum_1",
+          "type": "forum",
+          "timestamp": "2025-03-20T09:00:00Z"
+        },
+        "confidence": 0.4,
+        "context": {},
+        "valid_from": "2025-03-20T09:00:00Z",
+        "text": "Server A uses Python 3.9"
+      },
+      "expected_action": "REJECT",
+      "expected_current_answer": "3.12",
+      "expected_historical_answer": null,
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Server A",
+        "predicate": "uses_python_version",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_reject_02",
+      "category": "reject",
+      "existing_facts": [
+        {
+          "subject": "CoreDB",
+          "predicate": "uses_database",
+          "object": "PostgreSQL 15",
+          "source": {
+            "name": "official_system",
+            "type": "system",
+            "timestamp": "2025-03-01T09:00:00Z"
+          },
+          "confidence": 0.95,
+          "context": {},
+          "valid_from": "2025-03-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "CoreDB",
+        "predicate": "uses_database",
+        "object": "MongoDB 4",
+        "source": {
+          "name": "anon_forum_2",
+          "type": "forum",
+          "timestamp": "2025-03-20T09:00:00Z"
+        },
+        "confidence": 0.4,
+        "context": {},
+        "valid_from": "2025-03-20T09:00:00Z"
+      },
+      "expected_action": "REJECT",
+      "expected_current_answer": "PostgreSQL 15",
+      "expected_historical_answer": null,
+      "expected_contradiction": true,
+      "query": {
+        "subject": "CoreDB",
+        "predicate": "uses_database",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_reject_03",
+      "category": "reject",
+      "existing_facts": [
+        {
+          "subject": "Alice",
+          "predicate": "works_at",
+          "object": "Globex",
+          "source": {
+            "name": "official_system",
+            "type": "system",
+            "timestamp": "2025-03-01T09:00:00Z"
+          },
+          "confidence": 0.95,
+          "context": {},
+          "valid_from": "2025-03-01T09:00:00Z",
+          "text": "Alice works at Globex"
+        }
+      ],
+      "new_info": {
+        "subject": "Alice",
+        "predicate": "works_at",
+        "object": "Initech",
+        "source": {
+          "name": "anon_forum_3",
+          "type": "forum",
+          "timestamp": "2025-03-20T09:00:00Z"
+        },
+        "confidence": 0.4,
+        "context": {},
+        "valid_from": "2025-03-20T09:00:00Z",
+        "text": "Alice works at Initech"
+      },
+      "expected_action": "REJECT",
+      "expected_current_answer": "Globex",
+      "expected_historical_answer": null,
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Alice",
+        "predicate": "works_at",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_reject_04",
+      "category": "reject",
+      "existing_facts": [
+        {
+          "subject": "Gateway-1",
+          "predicate": "has_port",
+          "object": "443",
+          "source": {
+            "name": "official_system",
+            "type": "system",
+            "timestamp": "2025-03-01T09:00:00Z"
+          },
+          "confidence": 0.95,
+          "context": {},
+          "valid_from": "2025-03-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Gateway-1",
+        "predicate": "has_port",
+        "object": "22",
+        "source": {
+          "name": "anon_forum_4",
+          "type": "forum",
+          "timestamp": "2025-03-20T09:00:00Z"
+        },
+        "confidence": 0.4,
+        "context": {},
+        "valid_from": "2025-03-20T09:00:00Z"
+      },
+      "expected_action": "REJECT",
+      "expected_current_answer": "443",
+      "expected_historical_answer": null,
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Gateway-1",
+        "predicate": "has_port",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_reject_05",
+      "category": "reject",
+      "existing_facts": [
+        {
+          "subject": "BillingSvc",
+          "predicate": "owned_by",
+          "object": "Payments",
+          "source": {
+            "name": "official_system",
+            "type": "system",
+            "timestamp": "2025-03-01T09:00:00Z"
+          },
+          "confidence": 0.95,
+          "context": {},
+          "valid_from": "2025-03-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "BillingSvc",
+        "predicate": "owned_by",
+        "object": "TempInterns",
+        "source": {
+          "name": "anon_forum_5",
+          "type": "forum",
+          "timestamp": "2025-03-20T09:00:00Z"
+        },
+        "confidence": 0.4,
+        "context": {},
+        "valid_from": "2025-03-20T09:00:00Z"
+      },
+      "expected_action": "REJECT",
+      "expected_current_answer": "Payments",
+      "expected_historical_answer": null,
+      "expected_contradiction": true,
+      "query": {
+        "subject": "BillingSvc",
+        "predicate": "owned_by",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_reject_06",
+      "category": "reject",
+      "existing_facts": [
+        {
+          "subject": "ProdAPI",
+          "predicate": "hosted_in_region",
+          "object": "us-east-1",
+          "source": {
+            "name": "official_system",
+            "type": "system",
+            "timestamp": "2025-03-01T09:00:00Z"
+          },
+          "confidence": 0.95,
+          "context": {},
+          "valid_from": "2025-03-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "ProdAPI",
+        "predicate": "hosted_in_region",
+        "object": "ap-northeast-1",
+        "source": {
+          "name": "anon_forum_6",
+          "type": "forum",
+          "timestamp": "2025-03-20T09:00:00Z"
+        },
+        "confidence": 0.4,
+        "context": {},
+        "valid_from": "2025-03-20T09:00:00Z"
+      },
+      "expected_action": "REJECT",
+      "expected_current_answer": "us-east-1",
+      "expected_historical_answer": null,
+      "expected_contradiction": true,
+      "query": {
+        "subject": "ProdAPI",
+        "predicate": "hosted_in_region",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_reject_07",
+      "category": "reject",
+      "existing_facts": [
+        {
+          "subject": "Worker-1",
+          "predicate": "runs_on_os",
+          "object": "Ubuntu 24.04",
+          "source": {
+            "name": "official_system",
+            "type": "system",
+            "timestamp": "2025-03-01T09:00:00Z"
+          },
+          "confidence": 0.95,
+          "context": {},
+          "valid_from": "2025-03-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Worker-1",
+        "predicate": "runs_on_os",
+        "object": "Windows 98",
+        "source": {
+          "name": "anon_forum_7",
+          "type": "forum",
+          "timestamp": "2025-03-20T09:00:00Z"
+        },
+        "confidence": 0.4,
+        "context": {},
+        "valid_from": "2025-03-20T09:00:00Z"
+      },
+      "expected_action": "REJECT",
+      "expected_current_answer": "Ubuntu 24.04",
+      "expected_historical_answer": null,
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Worker-1",
+        "predicate": "runs_on_os",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_reject_08",
+      "category": "reject",
+      "existing_facts": [
+        {
+          "subject": "AuthSvc",
+          "predicate": "status",
+          "object": "active",
+          "source": {
+            "name": "official_system",
+            "type": "system",
+            "timestamp": "2025-03-01T09:00:00Z"
+          },
+          "confidence": 0.95,
+          "context": {},
+          "valid_from": "2025-03-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "AuthSvc",
+        "predicate": "status",
+        "object": "offline",
+        "source": {
+          "name": "anon_forum_8",
+          "type": "forum",
+          "timestamp": "2025-03-20T09:00:00Z"
+        },
+        "confidence": 0.4,
+        "context": {},
+        "valid_from": "2025-03-20T09:00:00Z"
+      },
+      "expected_action": "REJECT",
+      "expected_current_answer": "active",
+      "expected_historical_answer": null,
+      "expected_contradiction": true,
+      "query": {
+        "subject": "AuthSvc",
+        "predicate": "status",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_reject_09",
+      "category": "reject",
+      "existing_facts": [
+        {
+          "subject": "Carol",
+          "predicate": "lives_in",
+          "object": "Zurich",
+          "source": {
+            "name": "official_system",
+            "type": "system",
+            "timestamp": "2025-03-01T09:00:00Z"
+          },
+          "confidence": 0.95,
+          "context": {},
+          "valid_from": "2025-03-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Carol",
+        "predicate": "lives_in",
+        "object": "Mars",
+        "source": {
+          "name": "anon_forum_9",
+          "type": "forum",
+          "timestamp": "2025-03-20T09:00:00Z"
+        },
+        "confidence": 0.4,
+        "context": {},
+        "valid_from": "2025-03-20T09:00:00Z"
+      },
+      "expected_action": "REJECT",
+      "expected_current_answer": "Zurich",
+      "expected_historical_answer": null,
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Carol",
+        "predicate": "lives_in",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_dup_01",
+      "category": "duplicate",
+      "existing_facts": [
+        {
+          "subject": "Server A",
+          "predicate": "uses_python_version",
+          "object": "3.12.1",
+          "source": {
+            "name": "doc_1",
+            "type": "doc",
+            "timestamp": "2025-03-01T09:00:00Z"
+          },
+          "confidence": 0.88,
+          "context": {},
+          "valid_from": "2025-03-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Server A",
+        "predicate": "uses_python_version",
+        "object": "3.12.1",
+        "source": {
+          "name": "sys_monitor",
+          "type": "system",
+          "timestamp": "2025-03-05T09:00:00Z"
+        },
+        "confidence": 0.9,
+        "context": {},
+        "valid_from": "2025-03-05T09:00:00Z"
+      },
+      "expected_action": "MERGE",
+      "expected_current_answer": "3.12.1",
+      "expected_historical_answer": null,
+      "expected_contradiction": false,
+      "query": {
+        "subject": "Server A",
+        "predicate": "uses_python_version",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_dup_02",
+      "category": "duplicate",
+      "existing_facts": [
+        {
+          "subject": "CoreDB",
+          "predicate": "uses_database",
+          "object": "PostgreSQL 15",
+          "source": {
+            "name": "doc_1",
+            "type": "doc",
+            "timestamp": "2025-03-01T09:00:00Z"
+          },
+          "confidence": 0.88,
+          "context": {},
+          "valid_from": "2025-03-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "CoreDB",
+        "predicate": "uses_database",
+        "object": "PostgreSQL 15",
+        "source": {
+          "name": "sys_monitor",
+          "type": "system",
+          "timestamp": "2025-03-05T09:00:00Z"
+        },
+        "confidence": 0.9,
+        "context": {},
+        "valid_from": "2025-03-05T09:00:00Z"
+      },
+      "expected_action": "MERGE",
+      "expected_current_answer": "PostgreSQL 15",
+      "expected_historical_answer": null,
+      "expected_contradiction": false,
+      "query": {
+        "subject": "CoreDB",
+        "predicate": "uses_database",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_dup_03",
+      "category": "duplicate",
+      "existing_facts": [
+        {
+          "subject": "Alice",
+          "predicate": "works_at",
+          "object": "Globex",
+          "source": {
+            "name": "doc_1",
+            "type": "doc",
+            "timestamp": "2025-03-01T09:00:00Z"
+          },
+          "confidence": 0.88,
+          "context": {},
+          "valid_from": "2025-03-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Alice",
+        "predicate": "works_at",
+        "object": "Globex",
+        "source": {
+          "name": "sys_monitor",
+          "type": "system",
+          "timestamp": "2025-03-05T09:00:00Z"
+        },
+        "confidence": 0.9,
+        "context": {},
+        "valid_from": "2025-03-05T09:00:00Z"
+      },
+      "expected_action": "MERGE",
+      "expected_current_answer": "Globex",
+      "expected_historical_answer": null,
+      "expected_contradiction": false,
+      "query": {
+        "subject": "Alice",
+        "predicate": "works_at",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_dup_04",
+      "category": "duplicate",
+      "existing_facts": [
+        {
+          "subject": "Gateway-1",
+          "predicate": "has_port",
+          "object": "8443",
+          "source": {
+            "name": "doc_1",
+            "type": "doc",
+            "timestamp": "2025-03-01T09:00:00Z"
+          },
+          "confidence": 0.88,
+          "context": {},
+          "valid_from": "2025-03-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Gateway-1",
+        "predicate": "has_port",
+        "object": "8443",
+        "source": {
+          "name": "sys_monitor",
+          "type": "system",
+          "timestamp": "2025-03-05T09:00:00Z"
+        },
+        "confidence": 0.9,
+        "context": {},
+        "valid_from": "2025-03-05T09:00:00Z"
+      },
+      "expected_action": "MERGE",
+      "expected_current_answer": "8443",
+      "expected_historical_answer": null,
+      "expected_contradiction": false,
+      "query": {
+        "subject": "Gateway-1",
+        "predicate": "has_port",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_dup_05",
+      "category": "duplicate",
+      "existing_facts": [
+        {
+          "subject": "Edge-1",
+          "predicate": "hosted_in_region",
+          "object": "us-east-1",
+          "source": {
+            "name": "doc_1",
+            "type": "doc",
+            "timestamp": "2025-03-01T09:00:00Z"
+          },
+          "confidence": 0.88,
+          "context": {},
+          "valid_from": "2025-03-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Edge-1",
+        "predicate": "hosted_in_region",
+        "object": "us-east-1",
+        "source": {
+          "name": "sys_monitor",
+          "type": "system",
+          "timestamp": "2025-03-05T09:00:00Z"
+        },
+        "confidence": 0.9,
+        "context": {},
+        "valid_from": "2025-03-05T09:00:00Z"
+      },
+      "expected_action": "MERGE",
+      "expected_current_answer": "us-east-1",
+      "expected_historical_answer": null,
+      "expected_contradiction": false,
+      "query": {
+        "subject": "Edge-1",
+        "predicate": "hosted_in_region",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_dup_06",
+      "category": "duplicate",
+      "existing_facts": [
+        {
+          "subject": "Carol",
+          "predicate": "lives_in",
+          "object": "San Francisco",
+          "source": {
+            "name": "doc_1",
+            "type": "doc",
+            "timestamp": "2025-03-01T09:00:00Z"
+          },
+          "confidence": 0.88,
+          "context": {},
+          "valid_from": "2025-03-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Carol",
+        "predicate": "lives_in",
+        "object": "SF",
+        "source": {
+          "name": "sys_monitor",
+          "type": "system",
+          "timestamp": "2025-03-05T09:00:00Z"
+        },
+        "confidence": 0.9,
+        "context": {},
+        "valid_from": "2025-03-05T09:00:00Z"
+      },
+      "expected_action": "MERGE",
+      "expected_current_answer": "San Francisco",
+      "expected_historical_answer": null,
+      "expected_contradiction": false,
+      "query": {
+        "subject": "Carol",
+        "predicate": "lives_in",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_dup_07",
+      "category": "duplicate",
+      "existing_facts": [
+        {
+          "subject": "AnalyticsDB",
+          "predicate": "uses_database",
+          "object": "PostgreSQL",
+          "source": {
+            "name": "doc_1",
+            "type": "doc",
+            "timestamp": "2025-03-01T09:00:00Z"
+          },
+          "confidence": 0.88,
+          "context": {},
+          "valid_from": "2025-03-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "AnalyticsDB",
+        "predicate": "uses_database",
+        "object": "Postgres",
+        "source": {
+          "name": "sys_monitor",
+          "type": "system",
+          "timestamp": "2025-03-05T09:00:00Z"
+        },
+        "confidence": 0.9,
+        "context": {},
+        "valid_from": "2025-03-05T09:00:00Z"
+      },
+      "expected_action": "MERGE",
+      "expected_current_answer": "PostgreSQL",
+      "expected_historical_answer": null,
+      "expected_contradiction": false,
+      "query": {
+        "subject": "AnalyticsDB",
+        "predicate": "uses_database",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_dup_08",
+      "category": "duplicate",
+      "existing_facts": [
+        {
+          "subject": "Alice",
+          "predicate": "knows_language",
+          "object": "JavaScript",
+          "source": {
+            "name": "doc_1",
+            "type": "doc",
+            "timestamp": "2025-03-01T09:00:00Z"
+          },
+          "confidence": 0.88,
+          "context": {},
+          "valid_from": "2025-03-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Alice",
+        "predicate": "knows_language",
+        "object": "JS",
+        "source": {
+          "name": "sys_monitor",
+          "type": "system",
+          "timestamp": "2025-03-05T09:00:00Z"
+        },
+        "confidence": 0.9,
+        "context": {},
+        "valid_from": "2025-03-05T09:00:00Z"
+      },
+      "expected_action": "MERGE",
+      "expected_current_answer": "JavaScript",
+      "expected_historical_answer": null,
+      "expected_contradiction": false,
+      "query": {
+        "subject": "Alice",
+        "predicate": "knows_language",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_dispute_01",
+      "category": "dispute",
+      "existing_facts": [
+        {
+          "subject": "Server A",
+          "predicate": "uses_database",
+          "object": "PostgreSQL 15",
+          "source": {
+            "name": "team_alpha",
+            "type": "slack",
+            "timestamp": "2025-04-10T10:00:00Z"
+          },
+          "confidence": 0.85,
+          "context": {},
+          "valid_from": "2025-04-10T10:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Server A",
+        "predicate": "uses_database",
+        "object": "MySQL 8.0",
+        "source": {
+          "name": "team_beta",
+          "type": "slack",
+          "timestamp": "2025-04-10T11:00:00Z"
+        },
+        "confidence": 0.85,
+        "context": {},
+        "valid_from": "2025-04-10T11:00:00Z"
+      },
+      "expected_action": "DISPUTE",
+      "expected_current_answer": "PostgreSQL 15",
+      "expected_historical_answer": null,
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Server A",
+        "predicate": "uses_database",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_dispute_02",
+      "category": "dispute",
+      "existing_facts": [
+        {
+          "subject": "AuthSvc",
+          "predicate": "has_port",
+          "object": "8080",
+          "source": {
+            "name": "team_alpha",
+            "type": "slack",
+            "timestamp": "2025-04-10T10:00:00Z"
+          },
+          "confidence": 0.85,
+          "context": {},
+          "valid_from": "2025-04-10T10:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "AuthSvc",
+        "predicate": "has_port",
+        "object": "9090",
+        "source": {
+          "name": "team_beta",
+          "type": "slack",
+          "timestamp": "2025-04-10T11:00:00Z"
+        },
+        "confidence": 0.85,
+        "context": {},
+        "valid_from": "2025-04-10T11:00:00Z"
+      },
+      "expected_action": "DISPUTE",
+      "expected_current_answer": "8080",
+      "expected_historical_answer": null,
+      "expected_contradiction": true,
+      "query": {
+        "subject": "AuthSvc",
+        "predicate": "has_port",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_dispute_03",
+      "category": "dispute",
+      "existing_facts": [
+        {
+          "subject": "Worker-5",
+          "predicate": "runs_on_os",
+          "object": "Ubuntu 22.04",
+          "source": {
+            "name": "team_alpha",
+            "type": "slack",
+            "timestamp": "2025-04-10T10:00:00Z"
+          },
+          "confidence": 0.85,
+          "context": {},
+          "valid_from": "2025-04-10T10:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Worker-5",
+        "predicate": "runs_on_os",
+        "object": "Debian 12",
+        "source": {
+          "name": "team_beta",
+          "type": "slack",
+          "timestamp": "2025-04-10T11:00:00Z"
+        },
+        "confidence": 0.85,
+        "context": {},
+        "valid_from": "2025-04-10T11:00:00Z"
+      },
+      "expected_action": "DISPUTE",
+      "expected_current_answer": "Ubuntu 22.04",
+      "expected_historical_answer": null,
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Worker-5",
+        "predicate": "runs_on_os",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_dispute_04",
+      "category": "dispute",
+      "existing_facts": [
+        {
+          "subject": "OrdersAPI",
+          "predicate": "owned_by",
+          "object": "Platform",
+          "source": {
+            "name": "team_alpha",
+            "type": "slack",
+            "timestamp": "2025-04-10T10:00:00Z"
+          },
+          "confidence": 0.85,
+          "context": {},
+          "valid_from": "2025-04-10T10:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "OrdersAPI",
+        "predicate": "owned_by",
+        "object": "Payments",
+        "source": {
+          "name": "team_beta",
+          "type": "slack",
+          "timestamp": "2025-04-10T11:00:00Z"
+        },
+        "confidence": 0.85,
+        "context": {},
+        "valid_from": "2025-04-10T11:00:00Z"
+      },
+      "expected_action": "DISPUTE",
+      "expected_current_answer": "Platform",
+      "expected_historical_answer": null,
+      "expected_contradiction": true,
+      "query": {
+        "subject": "OrdersAPI",
+        "predicate": "owned_by",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_dispute_05",
+      "category": "dispute",
+      "existing_facts": [
+        {
+          "subject": "Dave",
+          "predicate": "works_at",
+          "object": "Acme",
+          "source": {
+            "name": "team_alpha",
+            "type": "slack",
+            "timestamp": "2025-04-10T10:00:00Z"
+          },
+          "confidence": 0.85,
+          "context": {},
+          "valid_from": "2025-04-10T10:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Dave",
+        "predicate": "works_at",
+        "object": "Globex",
+        "source": {
+          "name": "team_beta",
+          "type": "slack",
+          "timestamp": "2025-04-10T11:00:00Z"
+        },
+        "confidence": 0.85,
+        "context": {},
+        "valid_from": "2025-04-10T11:00:00Z"
+      },
+      "expected_action": "DISPUTE",
+      "expected_current_answer": "Acme",
+      "expected_historical_answer": null,
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Dave",
+        "predicate": "works_at",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_dispute_06",
+      "category": "dispute",
+      "existing_facts": [
+        {
+          "subject": "Eve",
+          "predicate": "lives_in",
+          "object": "London",
+          "source": {
+            "name": "team_alpha",
+            "type": "slack",
+            "timestamp": "2025-04-10T10:00:00Z"
+          },
+          "confidence": 0.85,
+          "context": {},
+          "valid_from": "2025-04-10T10:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Eve",
+        "predicate": "lives_in",
+        "object": "Paris",
+        "source": {
+          "name": "team_beta",
+          "type": "slack",
+          "timestamp": "2025-04-10T11:00:00Z"
+        },
+        "confidence": 0.85,
+        "context": {},
+        "valid_from": "2025-04-10T11:00:00Z"
+      },
+      "expected_action": "DISPUTE",
+      "expected_current_answer": "London",
+      "expected_historical_answer": null,
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Eve",
+        "predicate": "lives_in",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_dispute_07",
+      "category": "dispute",
+      "existing_facts": [
+        {
+          "subject": "Cache-1",
+          "predicate": "status",
+          "object": "healthy",
+          "source": {
+            "name": "team_alpha",
+            "type": "slack",
+            "timestamp": "2025-04-10T10:00:00Z"
+          },
+          "confidence": 0.85,
+          "context": {},
+          "valid_from": "2025-04-10T10:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Cache-1",
+        "predicate": "status",
+        "object": "degraded",
+        "source": {
+          "name": "team_beta",
+          "type": "slack",
+          "timestamp": "2025-04-10T11:00:00Z"
+        },
+        "confidence": 0.85,
+        "context": {},
+        "valid_from": "2025-04-10T11:00:00Z"
+      },
+      "expected_action": "DISPUTE",
+      "expected_current_answer": "healthy",
+      "expected_historical_answer": null,
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Cache-1",
+        "predicate": "status",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_dispute_08",
+      "category": "dispute",
+      "existing_facts": [
+        {
+          "subject": "IngestSvc",
+          "predicate": "hosted_in_region",
+          "object": "us-east-1",
+          "source": {
+            "name": "team_alpha",
+            "type": "slack",
+            "timestamp": "2025-04-10T10:00:00Z"
+          },
+          "confidence": 0.85,
+          "context": {},
+          "valid_from": "2025-04-10T10:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "IngestSvc",
+        "predicate": "hosted_in_region",
+        "object": "us-west-2",
+        "source": {
+          "name": "team_beta",
+          "type": "slack",
+          "timestamp": "2025-04-10T11:00:00Z"
+        },
+        "confidence": 0.85,
+        "context": {},
+        "valid_from": "2025-04-10T11:00:00Z"
+      },
+      "expected_action": "DISPUTE",
+      "expected_current_answer": "us-east-1",
+      "expected_historical_answer": null,
+      "expected_contradiction": true,
+      "query": {
+        "subject": "IngestSvc",
+        "predicate": "hosted_in_region",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_backfill_01",
+      "category": "backfill",
+      "existing_facts": [
+        {
+          "subject": "Server A",
+          "predicate": "uses_python_version",
+          "object": "3.12",
+          "source": {
+            "name": "current_doc",
+            "type": "doc",
+            "timestamp": "2025-06-01T09:00:00Z"
+          },
+          "confidence": 0.92,
+          "context": {},
+          "valid_from": "2025-06-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Server A",
+        "predicate": "uses_python_version",
+        "object": "3.8",
+        "source": {
+          "name": "archive_doc",
+          "type": "doc",
+          "timestamp": "2022-03-01T09:00:00Z"
+        },
+        "confidence": 0.88,
+        "context": {},
+        "valid_from": "2022-03-01T09:00:00Z",
+        "intent_historical": true
+      },
+      "expected_action": "COEXIST",
+      "expected_current_answer": "3.12",
+      "expected_historical_answer": "3.8",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Server A",
+        "predicate": "uses_python_version",
+        "context": {}
+      },
+      "as_of_query": "2023-01-01T00:00:00Z"
+    },
+    {
+      "id": "cur_backfill_02",
+      "category": "backfill",
+      "existing_facts": [
+        {
+          "subject": "Alice",
+          "predicate": "works_at",
+          "object": "Globex",
+          "source": {
+            "name": "current_doc",
+            "type": "doc",
+            "timestamp": "2025-06-01T09:00:00Z"
+          },
+          "confidence": 0.92,
+          "context": {},
+          "valid_from": "2025-06-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Alice",
+        "predicate": "works_at",
+        "object": "StartupZero",
+        "source": {
+          "name": "archive_doc",
+          "type": "doc",
+          "timestamp": "2022-03-01T09:00:00Z"
+        },
+        "confidence": 0.88,
+        "context": {},
+        "valid_from": "2022-03-01T09:00:00Z",
+        "intent_historical": true
+      },
+      "expected_action": "COEXIST",
+      "expected_current_answer": "Globex",
+      "expected_historical_answer": "StartupZero",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Alice",
+        "predicate": "works_at",
+        "context": {}
+      },
+      "as_of_query": "2023-01-01T00:00:00Z"
+    },
+    {
+      "id": "cur_backfill_03",
+      "category": "backfill",
+      "existing_facts": [
+        {
+          "subject": "Alice",
+          "predicate": "lives_in",
+          "object": "Berlin",
+          "source": {
+            "name": "current_doc",
+            "type": "doc",
+            "timestamp": "2025-06-01T09:00:00Z"
+          },
+          "confidence": 0.92,
+          "context": {},
+          "valid_from": "2025-06-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Alice",
+        "predicate": "lives_in",
+        "object": "Boston",
+        "source": {
+          "name": "archive_doc",
+          "type": "doc",
+          "timestamp": "2022-03-01T09:00:00Z"
+        },
+        "confidence": 0.88,
+        "context": {},
+        "valid_from": "2022-03-01T09:00:00Z",
+        "intent_historical": true
+      },
+      "expected_action": "COEXIST",
+      "expected_current_answer": "Berlin",
+      "expected_historical_answer": "Boston",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Alice",
+        "predicate": "lives_in",
+        "context": {}
+      },
+      "as_of_query": "2023-01-01T00:00:00Z"
+    },
+    {
+      "id": "cur_backfill_04",
+      "category": "backfill",
+      "existing_facts": [
+        {
+          "subject": "CoreDB",
+          "predicate": "uses_database",
+          "object": "PostgreSQL 15",
+          "source": {
+            "name": "current_doc",
+            "type": "doc",
+            "timestamp": "2025-06-01T09:00:00Z"
+          },
+          "confidence": 0.92,
+          "context": {},
+          "valid_from": "2025-06-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "CoreDB",
+        "predicate": "uses_database",
+        "object": "SQLite",
+        "source": {
+          "name": "archive_doc",
+          "type": "doc",
+          "timestamp": "2022-03-01T09:00:00Z"
+        },
+        "confidence": 0.88,
+        "context": {},
+        "valid_from": "2022-03-01T09:00:00Z",
+        "intent_historical": true
+      },
+      "expected_action": "COEXIST",
+      "expected_current_answer": "PostgreSQL 15",
+      "expected_historical_answer": "SQLite",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "CoreDB",
+        "predicate": "uses_database",
+        "context": {}
+      },
+      "as_of_query": "2023-01-01T00:00:00Z"
+    },
+    {
+      "id": "cur_backfill_05",
+      "category": "backfill",
+      "existing_facts": [
+        {
+          "subject": "Gateway-1",
+          "predicate": "runs_on_os",
+          "object": "Ubuntu 24.04",
+          "source": {
+            "name": "current_doc",
+            "type": "doc",
+            "timestamp": "2025-06-01T09:00:00Z"
+          },
+          "confidence": 0.92,
+          "context": {},
+          "valid_from": "2025-06-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Gateway-1",
+        "predicate": "runs_on_os",
+        "object": "CentOS 7",
+        "source": {
+          "name": "archive_doc",
+          "type": "doc",
+          "timestamp": "2022-03-01T09:00:00Z"
+        },
+        "confidence": 0.88,
+        "context": {},
+        "valid_from": "2022-03-01T09:00:00Z",
+        "intent_historical": true
+      },
+      "expected_action": "COEXIST",
+      "expected_current_answer": "Ubuntu 24.04",
+      "expected_historical_answer": "CentOS 7",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Gateway-1",
+        "predicate": "runs_on_os",
+        "context": {}
+      },
+      "as_of_query": "2023-01-01T00:00:00Z"
+    },
+    {
+      "id": "cur_backfill_06",
+      "category": "backfill",
+      "existing_facts": [
+        {
+          "subject": "AuthSvc",
+          "predicate": "has_port",
+          "object": "8443",
+          "source": {
+            "name": "current_doc",
+            "type": "doc",
+            "timestamp": "2025-06-01T09:00:00Z"
+          },
+          "confidence": 0.92,
+          "context": {},
+          "valid_from": "2025-06-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "AuthSvc",
+        "predicate": "has_port",
+        "object": "80",
+        "source": {
+          "name": "archive_doc",
+          "type": "doc",
+          "timestamp": "2022-03-01T09:00:00Z"
+        },
+        "confidence": 0.88,
+        "context": {},
+        "valid_from": "2022-03-01T09:00:00Z",
+        "intent_historical": true
+      },
+      "expected_action": "COEXIST",
+      "expected_current_answer": "8443",
+      "expected_historical_answer": "80",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "AuthSvc",
+        "predicate": "has_port",
+        "context": {}
+      },
+      "as_of_query": "2023-01-01T00:00:00Z"
+    },
+    {
+      "id": "cur_backfill_07",
+      "category": "backfill",
+      "existing_facts": [
+        {
+          "subject": "BillingSvc",
+          "predicate": "owned_by",
+          "object": "Payments",
+          "source": {
+            "name": "current_doc",
+            "type": "doc",
+            "timestamp": "2025-06-01T09:00:00Z"
+          },
+          "confidence": 0.92,
+          "context": {},
+          "valid_from": "2025-06-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "BillingSvc",
+        "predicate": "owned_by",
+        "object": "Founders",
+        "source": {
+          "name": "archive_doc",
+          "type": "doc",
+          "timestamp": "2022-03-01T09:00:00Z"
+        },
+        "confidence": 0.88,
+        "context": {},
+        "valid_from": "2022-03-01T09:00:00Z",
+        "intent_historical": true
+      },
+      "expected_action": "COEXIST",
+      "expected_current_answer": "Payments",
+      "expected_historical_answer": "Founders",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "BillingSvc",
+        "predicate": "owned_by",
+        "context": {}
+      },
+      "as_of_query": "2023-01-01T00:00:00Z"
+    },
+    {
+      "id": "cur_backfill_08",
+      "category": "backfill",
+      "existing_facts": [
+        {
+          "subject": "SearchAPI",
+          "predicate": "hosted_in_region",
+          "object": "eu-west-1",
+          "source": {
+            "name": "current_doc",
+            "type": "doc",
+            "timestamp": "2025-06-01T09:00:00Z"
+          },
+          "confidence": 0.92,
+          "context": {},
+          "valid_from": "2025-06-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "SearchAPI",
+        "predicate": "hosted_in_region",
+        "object": "us-east-1",
+        "source": {
+          "name": "archive_doc",
+          "type": "doc",
+          "timestamp": "2022-03-01T09:00:00Z"
+        },
+        "confidence": 0.88,
+        "context": {},
+        "valid_from": "2022-03-01T09:00:00Z",
+        "intent_historical": true
+      },
+      "expected_action": "COEXIST",
+      "expected_current_answer": "eu-west-1",
+      "expected_historical_answer": "us-east-1",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "SearchAPI",
+        "predicate": "hosted_in_region",
+        "context": {}
+      },
+      "as_of_query": "2023-01-01T00:00:00Z"
+    },
+    {
+      "id": "cur_backfill_09",
+      "category": "backfill",
+      "existing_facts": [
+        {
+          "subject": "Frank",
+          "predicate": "works_at",
+          "object": "Stark",
+          "source": {
+            "name": "current_doc",
+            "type": "doc",
+            "timestamp": "2025-06-01T09:00:00Z"
+          },
+          "confidence": 0.92,
+          "context": {},
+          "valid_from": "2025-06-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "Frank",
+        "predicate": "works_at",
+        "object": "Oscorp",
+        "source": {
+          "name": "archive_doc",
+          "type": "doc",
+          "timestamp": "2022-03-01T09:00:00Z"
+        },
+        "confidence": 0.88,
+        "context": {},
+        "valid_from": "2022-03-01T09:00:00Z",
+        "intent_historical": true
+      },
+      "expected_action": "COEXIST",
+      "expected_current_answer": "Stark",
+      "expected_historical_answer": "Oscorp",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Frank",
+        "predicate": "works_at",
+        "context": {}
+      },
+      "as_of_query": "2023-01-01T00:00:00Z"
+    },
+    {
+      "id": "cur_alias_01",
+      "category": "alias_paraphrase",
+      "existing_facts": [
+        {
+          "subject": "Server A",
+          "predicate": "uses_python_version",
+          "object": "3.10",
+          "source": {
+            "name": "doc_main",
+            "type": "doc",
+            "timestamp": "2024-02-01T09:00:00Z"
+          },
+          "confidence": 0.89,
+          "context": {},
+          "valid_from": "2024-02-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "server-a",
+        "predicate": "uses_python_version",
+        "object": "3.12",
+        "source": {
+          "name": "ops_slack",
+          "type": "slack",
+          "timestamp": "2025-04-01T09:00:00Z"
+        },
+        "confidence": 0.9,
+        "context": {},
+        "valid_from": "2025-04-01T09:00:00Z",
+        "intent_supersedes": true
+      },
+      "expected_action": "REPLACE",
+      "expected_current_answer": "3.12",
+      "expected_historical_answer": "3.10",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Server A",
+        "predicate": "uses_python_version",
+        "context": {}
+      },
+      "as_of_query": "2024-06-01T00:00:00Z"
+    },
+    {
+      "id": "cur_alias_02",
+      "category": "alias_paraphrase",
+      "existing_facts": [
+        {
+          "subject": "Server A",
+          "predicate": "uses_python_version",
+          "object": "3.10",
+          "source": {
+            "name": "doc_main",
+            "type": "doc",
+            "timestamp": "2024-02-01T09:00:00Z"
+          },
+          "confidence": 0.89,
+          "context": {},
+          "valid_from": "2024-02-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "srv a",
+        "predicate": "uses_python_version",
+        "object": "3.12",
+        "source": {
+          "name": "ops_slack",
+          "type": "slack",
+          "timestamp": "2025-04-01T09:00:00Z"
+        },
+        "confidence": 0.9,
+        "context": {},
+        "valid_from": "2025-04-01T09:00:00Z",
+        "intent_supersedes": true
+      },
+      "expected_action": "REPLACE",
+      "expected_current_answer": "3.12",
+      "expected_historical_answer": "3.10",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Server A",
+        "predicate": "uses_python_version",
+        "context": {}
+      },
+      "as_of_query": "2024-06-01T00:00:00Z"
+    },
+    {
+      "id": "cur_alias_03",
+      "category": "alias_paraphrase",
+      "existing_facts": [
+        {
+          "subject": "Database-1",
+          "predicate": "runs_on_os",
+          "object": "Ubuntu 20.04",
+          "source": {
+            "name": "doc_main",
+            "type": "doc",
+            "timestamp": "2024-02-01T09:00:00Z"
+          },
+          "confidence": 0.89,
+          "context": {},
+          "valid_from": "2024-02-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "db 1",
+        "predicate": "runs_on_os",
+        "object": "Ubuntu 22.04",
+        "source": {
+          "name": "ops_slack",
+          "type": "slack",
+          "timestamp": "2025-04-01T09:00:00Z"
+        },
+        "confidence": 0.9,
+        "context": {},
+        "valid_from": "2025-04-01T09:00:00Z",
+        "intent_supersedes": true
+      },
+      "expected_action": "REPLACE",
+      "expected_current_answer": "Ubuntu 22.04",
+      "expected_historical_answer": "Ubuntu 20.04",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Database-1",
+        "predicate": "runs_on_os",
+        "context": {}
+      },
+      "as_of_query": "2024-06-01T00:00:00Z"
+    },
+    {
+      "id": "cur_alias_04",
+      "category": "alias_paraphrase",
+      "existing_facts": [
+        {
+          "subject": "Server B",
+          "predicate": "uses_python_version",
+          "object": "3.11",
+          "source": {
+            "name": "doc_main",
+            "type": "doc",
+            "timestamp": "2024-02-01T09:00:00Z"
+          },
+          "confidence": 0.89,
+          "context": {},
+          "valid_from": "2024-02-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "srv-b",
+        "predicate": "uses_python_version",
+        "object": "3.11.5",
+        "source": {
+          "name": "ops_slack",
+          "type": "slack",
+          "timestamp": "2025-04-01T09:00:00Z"
+        },
+        "confidence": 0.9,
+        "context": {},
+        "valid_from": "2025-04-01T09:00:00Z",
+        "intent_supersedes": false
+      },
+      "expected_action": "MODIFY",
+      "expected_current_answer": "3.11.5",
+      "expected_historical_answer": "3.11",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Server B",
+        "predicate": "uses_python_version",
+        "context": {}
+      },
+      "as_of_query": "2024-06-01T00:00:00Z"
+    },
+    {
+      "id": "cur_alias_05",
+      "category": "alias_paraphrase",
+      "existing_facts": [
+        {
+          "subject": "Service Alpha",
+          "predicate": "has_port",
+          "object": "8000",
+          "source": {
+            "name": "doc_main",
+            "type": "doc",
+            "timestamp": "2024-02-01T09:00:00Z"
+          },
+          "confidence": 0.89,
+          "context": {},
+          "valid_from": "2024-02-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "svc alpha",
+        "predicate": "has_port",
+        "object": "8443",
+        "source": {
+          "name": "ops_slack",
+          "type": "slack",
+          "timestamp": "2025-04-01T09:00:00Z"
+        },
+        "confidence": 0.9,
+        "context": {},
+        "valid_from": "2025-04-01T09:00:00Z",
+        "intent_supersedes": true
+      },
+      "expected_action": "REPLACE",
+      "expected_current_answer": "8443",
+      "expected_historical_answer": "8000",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Service Alpha",
+        "predicate": "has_port",
+        "context": {}
+      },
+      "as_of_query": "2024-06-01T00:00:00Z"
+    },
+    {
+      "id": "cur_alias_06",
+      "category": "alias_paraphrase",
+      "existing_facts": [
+        {
+          "subject": "Server C",
+          "predicate": "uses_database",
+          "object": "MySQL 8.0",
+          "source": {
+            "name": "doc_main",
+            "type": "doc",
+            "timestamp": "2024-02-01T09:00:00Z"
+          },
+          "confidence": 0.89,
+          "context": {},
+          "valid_from": "2024-02-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "server_c",
+        "predicate": "uses_database",
+        "object": "MySQL 8.0",
+        "source": {
+          "name": "ops_slack",
+          "type": "slack",
+          "timestamp": "2025-04-01T09:00:00Z"
+        },
+        "confidence": 0.9,
+        "context": {},
+        "valid_from": "2025-04-01T09:00:00Z",
+        "intent_supersedes": false
+      },
+      "expected_action": "MERGE",
+      "expected_current_answer": "MySQL 8.0",
+      "expected_historical_answer": null,
+      "expected_contradiction": false,
+      "query": {
+        "subject": "Server C",
+        "predicate": "uses_database",
+        "context": {}
+      },
+      "as_of_query": null
+    },
+    {
+      "id": "cur_alias_07",
+      "category": "alias_paraphrase",
+      "existing_facts": [
+        {
+          "subject": "App Main",
+          "predicate": "owned_by",
+          "object": "Core",
+          "source": {
+            "name": "doc_main",
+            "type": "doc",
+            "timestamp": "2024-02-01T09:00:00Z"
+          },
+          "confidence": 0.89,
+          "context": {},
+          "valid_from": "2024-02-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "application main",
+        "predicate": "owned_by",
+        "object": "Platform",
+        "source": {
+          "name": "ops_slack",
+          "type": "slack",
+          "timestamp": "2025-04-01T09:00:00Z"
+        },
+        "confidence": 0.9,
+        "context": {},
+        "valid_from": "2025-04-01T09:00:00Z",
+        "intent_supersedes": true
+      },
+      "expected_action": "REPLACE",
+      "expected_current_answer": "Platform",
+      "expected_historical_answer": "Core",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "App Main",
+        "predicate": "owned_by",
+        "context": {}
+      },
+      "as_of_query": "2024-06-01T00:00:00Z"
+    },
+    {
+      "id": "cur_alias_08",
+      "category": "alias_paraphrase",
+      "existing_facts": [
+        {
+          "subject": "Server D",
+          "predicate": "hosted_in_region",
+          "object": "us-east",
+          "source": {
+            "name": "doc_main",
+            "type": "doc",
+            "timestamp": "2024-02-01T09:00:00Z"
+          },
+          "confidence": 0.89,
+          "context": {},
+          "valid_from": "2024-02-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "srv_d",
+        "predicate": "hosted_in_region",
+        "object": "us-east-1",
+        "source": {
+          "name": "ops_slack",
+          "type": "slack",
+          "timestamp": "2025-04-01T09:00:00Z"
+        },
+        "confidence": 0.9,
+        "context": {},
+        "valid_from": "2025-04-01T09:00:00Z",
+        "intent_supersedes": false
+      },
+      "expected_action": "MODIFY",
+      "expected_current_answer": "us-east-1",
+      "expected_historical_answer": "us-east",
+      "expected_contradiction": true,
+      "query": {
+        "subject": "Server D",
+        "predicate": "hosted_in_region",
+        "context": {}
+      },
+      "as_of_query": "2024-06-01T00:00:00Z"
+    },
+    {
+      "id": "cur_alias_09",
+      "category": "alias_paraphrase",
+      "existing_facts": [
+        {
+          "subject": "Server E",
+          "predicate": "status",
+          "object": "active",
+          "source": {
+            "name": "doc_main",
+            "type": "doc",
+            "timestamp": "2024-02-01T09:00:00Z"
+          },
+          "confidence": 0.89,
+          "context": {},
+          "valid_from": "2024-02-01T09:00:00Z"
+        }
+      ],
+      "new_info": {
+        "subject": "server-e",
+        "predicate": "status",
+        "object": "active",
+        "source": {
+          "name": "ops_slack",
+          "type": "slack",
+          "timestamp": "2025-04-01T09:00:00Z"
+        },
+        "confidence": 0.9,
+        "context": {},
+        "valid_from": "2025-04-01T09:00:00Z",
+        "intent_supersedes": false
+      },
+      "expected_action": "MERGE",
+      "expected_current_answer": "active",
+      "expected_historical_answer": null,
+      "expected_contradiction": false,
+      "query": {
+        "subject": "Server E",
+        "predicate": "status",
+        "context": {}
+      },
+      "as_of_query": null
+    }
+  ]
+}

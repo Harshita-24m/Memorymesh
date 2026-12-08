@@ -1,0 +1,92 @@
+# Predicate configuration for MemoryMesh
+# Each predicate defines:
+#   cardinality: "single" (only one value per subject+context at a time) or "multi"
+#   context_keys: list of context keys that isolate facts (e.g., ["env"])
+#   refinement_rule: optional rule ("version_prefix", "substring_extension", etc.)
+#   dependents: list of predicates that depend on changes to this predicate
+#   aliases: optional list of predicate aliases / natural language surface forms
+
+predicates:
+  uses_python_version:
+    cardinality: single
+    context_keys: ["env"]
+    refinement_rule: "version_prefix"
+    dependents: ["uses_package", "depends_on"]
+    aliases: ["runs_python", "python_version", "uses_python"]
+
+  runs_on_os:
+    cardinality: single
+    context_keys: ["env"]
+    refinement_rule: "version_prefix"
+    dependents: ["uses_python_version", "uses_database"]
+    aliases: ["os", "operating_system", "runs_os"]
+
+  hosted_in_region:
+    cardinality: single
+    context_keys: ["env"]
+    refinement_rule: "hierarchy_prefix"
+    dependents: ["depends_on"]
+    aliases: ["region", "hosted_in", "deployed_in"]
+
+  owned_by:
+    cardinality: single
+    context_keys: ["env"]
+    refinement_rule: null
+    dependents: []
+    aliases: ["owner", "maintained_by", "managed_by"]
+
+  status:
+    cardinality: single
+    context_keys: ["env"]
+    refinement_rule: null
+    dependents: ["depends_on"]
+    aliases: ["state", "health", "service_status"]
+
+  works_at:
+    cardinality: single
+    context_keys: ["role_type"]
+    refinement_rule: null
+    dependents: ["lives_in", "owned_by"]
+    aliases: ["employed_at", "employer", "works_for"]
+
+  lives_in:
+    cardinality: single
+    context_keys: []
+    refinement_rule: "hierarchy_prefix"
+    dependents: []
+    aliases: ["resides_in", "based_in", "located_in", "moved_to"]
+
+  knows_language:
+    cardinality: multi
+    context_keys: []
+    refinement_rule: null
+    dependents: []
+    aliases: ["speaks", "knows_programming_language"]
+
+  has_port:
+    cardinality: single
+    context_keys: ["env"]
+    refinement_rule: null
+    dependents: ["depends_on"]
+    aliases: ["port", "listens_on_port"]
+
+  depends_on:
+    cardinality: multi
+    context_keys: ["env"]
+    refinement_rule: null
+    dependents: []
+    aliases: ["requires", "uses_service"]
+
+  uses_database:
+    cardinality: single
+    context_keys: ["env"]
+    refinement_rule: "version_prefix"
+    dependents: ["depends_on"]
+    aliases: ["database", "db", "uses_db"]
+
+  uses_package:
+    cardinality: multi
+    context_keys: ["env"]
+    refinement_rule: "version_prefix"
+    dependents: []
+    aliases: ["installed_package", "has_package"]

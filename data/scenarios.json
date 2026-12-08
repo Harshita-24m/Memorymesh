@@ -1,0 +1,184 @@
+{
+  "scenarios": [
+    {
+      "id": "server_a",
+      "name": "Server A Infrastructure Lifecycle",
+      "description": "Demonstrates REPLACE, REJECT, COEXIST (env), MODIFY (refinement), DISPUTE, MERGE (corroboration), dependency NEEDS_REVIEW, and bitemporal queries.",
+      "steps": [
+        {
+          "step": 1,
+          "label": "Initial baseline Python version",
+          "text": "Server A uses Python 3.10",
+          "source": {"name": "infra_runbook", "type": "doc", "timestamp": "2024-01-15T09:00:00Z"},
+          "confidence": 0.90,
+          "expected_action": "COEXIST",
+          "expected_status": "CURRENT"
+        },
+        {
+          "step": 2,
+          "label": "Planned migration to Python 3.12",
+          "text": "Server A migrated to Python 3.12",
+          "source": {"name": "platform_slack", "type": "slack", "timestamp": "2026-03-01T10:00:00Z"},
+          "confidence": 0.88,
+          "expected_action": "REPLACE",
+          "expected_status": "CURRENT"
+        },
+        {
+          "step": 3,
+          "label": "Low-trust forum rumor",
+          "text": "Server A uses Python 3.9",
+          "source": {"name": "random_forum_post", "type": "forum", "timestamp": "2026-03-10T12:00:00Z"},
+          "confidence": 0.45,
+          "expected_action": "REJECT",
+          "expected_status": "REJECTED"
+        },
+        {
+          "step": 4,
+          "label": "Context-isolated staging version",
+          "text": "Staging Server A runs Python 3.11",
+          "source": {"name": "release_email", "type": "email", "timestamp": "2026-03-20T14:00:00Z"},
+          "confidence": 0.88,
+          "expected_action": "COEXIST",
+          "expected_status": "CURRENT"
+        },
+        {
+          "step": 5,
+          "label": "Patch version refinement (3.12 -> 3.12.1)",
+          "text": "Python 3.12.1 is installed on Server A",
+          "source": {"name": "deploy_daemon", "type": "system", "timestamp": "2026-04-01T08:00:00Z"},
+          "confidence": 0.92,
+          "expected_action": "MODIFY",
+          "expected_status": "CURRENT"
+        },
+        {
+          "step": 6,
+          "label": "Equal-trust database claim A",
+          "text": "Server A uses PostgreSQL 15",
+          "source": {"name": "ops_channel", "type": "slack", "timestamp": "2026-04-10T11:00:00Z"},
+          "confidence": 0.85,
+          "expected_action": "COEXIST",
+          "expected_status": "CURRENT"
+        },
+        {
+          "step": 6.5,
+          "label": "Equal-trust same-date disagreeing claim B -> DISPUTE",
+          "text": "Server A uses MySQL 8.0",
+          "source": {"name": "backend_channel", "type": "slack", "timestamp": "2026-04-10T11:30:00Z"},
+          "confidence": 0.85,
+          "expected_action": "DISPUTE",
+          "expected_status": "DISPUTED"
+        },
+        {
+          "step": 7,
+          "label": "Duplicate corroboration of Python 3.12.1",
+          "text": "Python 3.12.1 is installed on Server A",
+          "source": {"name": "telemetry_agent", "type": "system", "timestamp": "2026-04-12T09:00:00Z"},
+          "confidence": 0.92,
+          "expected_action": "MERGE",
+          "expected_status": "CURRENT"
+        },
+        {
+          "step": 8,
+          "label": "Register App X dependency on Server A",
+          "text": "App X depends on Server A",
+          "source": {"name": "arch_doc", "type": "doc", "timestamp": "2026-04-15T10:00:00Z"},
+          "confidence": 0.90,
+          "expected_action": "COEXIST",
+          "expected_status": "CURRENT"
+        },
+        {
+          "step": 8.5,
+          "label": "Upgrade Python on Server A -> flags App X NEEDS_REVIEW",
+          "text": "Server A upgraded to Python 3.13",
+          "source": {"name": "ci_pipeline", "type": "system", "timestamp": "2026-05-01T10:00:00Z"},
+          "confidence": 0.95,
+          "expected_action": "REPLACE",
+          "expected_status": "CURRENT",
+          "expects_affected_review": true
+        }
+      ],
+      "queries": [
+        {"question": "What Python does Server A use now?", "expected_contains": "3.13"},
+        {"question": "What Python did Server A use in 2025?", "expected_contains": "3.10"},
+        {"question": "What Python does Server A use in staging?", "expected_contains": "3.11"},
+        {"question": "What did we believe on 2026-02-01?", "as_known_at": "2026-02-01T00:00:00Z", "subject": "Server A", "predicate": "uses_python_version", "expected_contains": "3.10"}
+      ]
+    },
+    {
+      "id": "alice_career",
+      "name": "Alice Career & Relocation",
+      "description": "Non-infrastructure HR/personal knowledge graph showing employer updates, relocation, low-trust rejection, and multi-cardinality skills.",
+      "steps": [
+        {
+          "step": 1,
+          "label": "Initial employer",
+          "text": "Alice works at Acme",
+          "source": {"name": "hr_roster", "type": "doc", "timestamp": "2023-05-01T09:00:00Z"},
+          "confidence": 0.92,
+          "expected_action": "COEXIST",
+          "expected_status": "CURRENT"
+        },
+        {
+          "step": 2,
+          "label": "Initial city",
+          "text": "Alice lives in Chicago",
+          "source": {"name": "hr_roster", "type": "doc", "timestamp": "2023-05-01T09:05:00Z"},
+          "confidence": 0.90,
+          "expected_action": "COEXIST",
+          "expected_status": "CURRENT"
+        },
+        {
+          "step": 3,
+          "label": "Job change to Globex (triggers location review)",
+          "text": "Alice now works at Globex",
+          "source": {"name": "offer_email", "type": "email", "timestamp": "2025-02-15T11:00:00Z"},
+          "confidence": 0.90,
+          "expected_action": "REPLACE",
+          "expected_status": "CURRENT",
+          "expects_affected_review": true
+        },
+        {
+          "step": 4,
+          "label": "Relocation to Berlin",
+          "text": "Alice moved to Berlin",
+          "source": {"name": "alice_slack", "type": "slack", "timestamp": "2025-03-01T15:00:00Z"},
+          "confidence": 0.88,
+          "expected_action": "REPLACE",
+          "expected_status": "CURRENT"
+        },
+        {
+          "step": 5,
+          "label": "Low-trust rumor rejected",
+          "text": "Alice works at Initech",
+          "source": {"name": "gossip_forum", "type": "forum", "timestamp": "2025-04-01T12:00:00Z"},
+          "confidence": 0.40,
+          "expected_action": "REJECT",
+          "expected_status": "REJECTED"
+        },
+        {
+          "step": 6,
+          "label": "Multi-cardinality skill 1",
+          "text": "Alice knows Python",
+          "source": {"name": "alice_profile", "type": "user", "timestamp": "2025-05-01T10:00:00Z"},
+          "confidence": 0.85,
+          "expected_action": "COEXIST",
+          "expected_status": "CURRENT"
+        },
+        {
+          "step": 7,
+          "label": "Multi-cardinality skill 2 coexists",
+          "text": "Alice knows Rust",
+          "source": {"name": "alice_profile", "type": "user", "timestamp": "2025-05-02T10:00:00Z"},
+          "confidence": 0.85,
+          "expected_action": "COEXIST",
+          "expected_status": "CURRENT"
+        }
+      ],
+      "queries": [
+        {"question": "Where does Alice work now?", "subject": "Alice", "predicate": "works_at", "expected_contains": "Globex"},
+        {"question": "Where does Alice live now?", "subject": "Alice", "predicate": "lives_in", "expected_contains": "Berlin"},
+        {"question": "Where did Alice work in 2024?", "subject": "Alice", "predicate": "works_at", "as_of": "2024-06-01T00:00:00Z", "expected_contains": "Acme"}
+      ]
+    }
+  ]
+}

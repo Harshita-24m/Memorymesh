@@ -1,0 +1,3008 @@
+{
+  "metadata": {
+    "rows": 300,
+    "provenance": "Offline Wikidata-style temporal stream derived from structured entity-role/version transitions (no network fetch)."
+  },
+  "facts": [
+    {
+      "row_id": "wd_0000",
+      "subject": "TechCorp",
+      "predicate": "owned_by",
+      "object": "Founder Group",
+      "start_time": "2016-03-01T00:00:00Z",
+      "end_time": "2016-12-10T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0001",
+      "subject": "TechCorp",
+      "predicate": "owned_by",
+      "object": "Alpha Capital",
+      "start_time": "2016-12-10T00:00:00Z",
+      "end_time": "2017-12-21T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0002",
+      "subject": "TechCorp",
+      "predicate": "owned_by",
+      "object": "Global Holdings",
+      "start_time": "2017-12-21T00:00:00Z",
+      "end_time": "2018-09-06T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0003",
+      "subject": "TechCorp",
+      "predicate": "owned_by",
+      "object": "Public Float",
+      "start_time": "2018-09-06T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0004",
+      "subject": "CloudOS",
+      "predicate": "uses_python_version",
+      "object": "3.8",
+      "start_time": "2016-02-01T00:00:00Z",
+      "end_time": "2016-12-06T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0005",
+      "subject": "CloudOS",
+      "predicate": "uses_python_version",
+      "object": "3.10",
+      "start_time": "2016-12-06T00:00:00Z",
+      "end_time": "2018-01-20T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0006",
+      "subject": "CloudOS",
+      "predicate": "uses_python_version",
+      "object": "3.11",
+      "start_time": "2018-01-20T00:00:00Z",
+      "end_time": "2018-12-09T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.86
+    },
+    {
+      "row_id": "wd_0007",
+      "subject": "CloudOS",
+      "predicate": "uses_python_version",
+      "object": "3.12",
+      "start_time": "2018-12-09T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0008",
+      "subject": "MetroCity",
+      "predicate": "hosted_in_region",
+      "object": "region-north",
+      "start_time": "2019-01-01T00:00:00Z",
+      "end_time": "2019-09-01T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0009",
+      "subject": "MetroCity",
+      "predicate": "hosted_in_region",
+      "object": "region-central",
+      "start_time": "2019-09-01T00:00:00Z",
+      "end_time": "2020-12-13T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0010",
+      "subject": "MetroCity",
+      "predicate": "hosted_in_region",
+      "object": "region-metro-1",
+      "start_time": "2020-12-13T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0011",
+      "subject": "Alice Vance",
+      "predicate": "works_at",
+      "object": "MIT",
+      "start_time": "2017-02-01T00:00:00Z",
+      "end_time": "2017-10-09T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0012",
+      "subject": "Alice Vance",
+      "predicate": "works_at",
+      "object": "CERN",
+      "start_time": "2017-10-09T00:00:00Z",
+      "end_time": "2019-01-12T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0013",
+      "subject": "Alice Vance",
+      "predicate": "works_at",
+      "object": "ETH Zurich",
+      "start_time": "2019-01-12T00:00:00Z",
+      "end_time": "2020-01-22T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.91
+    },
+    {
+      "row_id": "wd_0014",
+      "subject": "Alice Vance",
+      "predicate": "works_at",
+      "object": "Max Planck Institute",
+      "start_time": "2020-01-22T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0015",
+      "subject": "Bob Patel",
+      "predicate": "lives_in",
+      "object": "Boston",
+      "start_time": "2018-05-01T00:00:00Z",
+      "end_time": "2019-08-31T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0016",
+      "subject": "Bob Patel",
+      "predicate": "lives_in",
+      "object": "London",
+      "start_time": "2019-08-31T00:00:00Z",
+      "end_time": "2021-01-21T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0017",
+      "subject": "Bob Patel",
+      "predicate": "lives_in",
+      "object": "Zurich",
+      "start_time": "2021-01-21T00:00:00Z",
+      "end_time": "2022-02-26T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.86
+    },
+    {
+      "row_id": "wd_0018",
+      "subject": "Bob Patel",
+      "predicate": "lives_in",
+      "object": "Singapore",
+      "start_time": "2022-02-26T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0019",
+      "subject": "CoreDB",
+      "predicate": "uses_database",
+      "object": "PostgreSQL 12",
+      "start_time": "2019-05-01T00:00:00Z",
+      "end_time": "2020-07-28T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0020",
+      "subject": "CoreDB",
+      "predicate": "uses_database",
+      "object": "PostgreSQL 14",
+      "start_time": "2020-07-28T00:00:00Z",
+      "end_time": "2021-04-10T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0021",
+      "subject": "CoreDB",
+      "predicate": "uses_database",
+      "object": "PostgreSQL 16",
+      "start_time": "2021-04-10T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0022",
+      "subject": "Gateway-1",
+      "predicate": "runs_on_os",
+      "object": "Ubuntu 18.04",
+      "start_time": "2016-04-01T00:00:00Z",
+      "end_time": "2017-04-10T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0023",
+      "subject": "Gateway-1",
+      "predicate": "runs_on_os",
+      "object": "Ubuntu 20.04",
+      "start_time": "2017-04-10T00:00:00Z",
+      "end_time": "2018-05-27T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0024",
+      "subject": "Gateway-1",
+      "predicate": "runs_on_os",
+      "object": "Ubuntu 22.04",
+      "start_time": "2018-05-27T00:00:00Z",
+      "end_time": "2019-02-28T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0025",
+      "subject": "Gateway-1",
+      "predicate": "runs_on_os",
+      "object": "Ubuntu 24.04",
+      "start_time": "2019-02-28T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0026",
+      "subject": "Service-Alpha",
+      "predicate": "status",
+      "object": "beta",
+      "start_time": "2018-01-01T00:00:00Z",
+      "end_time": "2018-12-03T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0027",
+      "subject": "Service-Alpha",
+      "predicate": "status",
+      "object": "active",
+      "start_time": "2018-12-03T00:00:00Z",
+      "end_time": "2020-02-02T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.86
+    },
+    {
+      "row_id": "wd_0028",
+      "subject": "Service-Alpha",
+      "predicate": "status",
+      "object": "maintenance",
+      "start_time": "2020-02-02T00:00:00Z",
+      "end_time": "2021-03-28T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.96
+    },
+    {
+      "row_id": "wd_0029",
+      "subject": "Service-Alpha",
+      "predicate": "status",
+      "object": "retired",
+      "start_time": "2021-03-28T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.91
+    },
+    {
+      "row_id": "wd_0030",
+      "subject": "Carol Kim",
+      "predicate": "works_at",
+      "object": "Stanford",
+      "start_time": "2016-06-01T00:00:00Z",
+      "end_time": "2017-06-23T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.96
+    },
+    {
+      "row_id": "wd_0031",
+      "subject": "Carol Kim",
+      "predicate": "works_at",
+      "object": "Berkeley",
+      "start_time": "2017-06-23T00:00:00Z",
+      "end_time": "2018-06-17T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.91
+    },
+    {
+      "row_id": "wd_0032",
+      "subject": "Carol Kim",
+      "predicate": "works_at",
+      "object": "DeepMind",
+      "start_time": "2018-06-17T00:00:00Z",
+      "end_time": "2019-05-13T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0033",
+      "subject": "Carol Kim",
+      "predicate": "works_at",
+      "object": "Anthropic",
+      "start_time": "2019-05-13T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0034",
+      "subject": "Dan Lee",
+      "predicate": "lives_in",
+      "object": "Seoul",
+      "start_time": "2019-01-01T00:00:00Z",
+      "end_time": "2019-09-03T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0035",
+      "subject": "Dan Lee",
+      "predicate": "lives_in",
+      "object": "Tokyo",
+      "start_time": "2019-09-03T00:00:00Z",
+      "end_time": "2020-08-06T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.86
+    },
+    {
+      "row_id": "wd_0036",
+      "subject": "Dan Lee",
+      "predicate": "lives_in",
+      "object": "San Francisco",
+      "start_time": "2020-08-06T00:00:00Z",
+      "end_time": "2021-09-30T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0037",
+      "subject": "Dan Lee",
+      "predicate": "lives_in",
+      "object": "Seattle",
+      "start_time": "2021-09-30T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0038",
+      "subject": "EdgeNode-1",
+      "predicate": "has_port",
+      "object": "8000",
+      "start_time": "2016-01-01T00:00:00Z",
+      "end_time": "2016-09-29T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.91
+    },
+    {
+      "row_id": "wd_0039",
+      "subject": "EdgeNode-1",
+      "predicate": "has_port",
+      "object": "8080",
+      "start_time": "2016-09-29T00:00:00Z",
+      "end_time": "2017-07-11T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0040",
+      "subject": "EdgeNode-1",
+      "predicate": "has_port",
+      "object": "8443",
+      "start_time": "2017-07-11T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0041",
+      "subject": "DataLake",
+      "predicate": "owned_by",
+      "object": "Analytics Team",
+      "start_time": "2019-01-01T00:00:00Z",
+      "end_time": "2020-06-03T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0042",
+      "subject": "DataLake",
+      "predicate": "owned_by",
+      "object": "Platform Team",
+      "start_time": "2020-06-03T00:00:00Z",
+      "end_time": "2021-08-23T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.86
+    },
+    {
+      "row_id": "wd_0043",
+      "subject": "DataLake",
+      "predicate": "owned_by",
+      "object": "AI Infra",
+      "start_time": "2021-08-23T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0044",
+      "subject": "Eve Adams",
+      "predicate": "works_at",
+      "object": "Oxford",
+      "start_time": "2019-01-01T00:00:00Z",
+      "end_time": "2020-02-16T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0045",
+      "subject": "Eve Adams",
+      "predicate": "works_at",
+      "object": "Cambridge",
+      "start_time": "2020-02-16T00:00:00Z",
+      "end_time": "2020-10-25T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0046",
+      "subject": "Eve Adams",
+      "predicate": "works_at",
+      "object": "Alan Turing Institute",
+      "start_time": "2020-10-25T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.95
+    },
+    {
+      "row_id": "wd_0047",
+      "subject": "Frank Moore",
+      "predicate": "lives_in",
+      "object": "Chicago",
+      "start_time": "2019-01-01T00:00:00Z",
+      "end_time": "2019-11-10T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0048",
+      "subject": "Frank Moore",
+      "predicate": "lives_in",
+      "object": "Austin",
+      "start_time": "2019-11-10T00:00:00Z",
+      "end_time": "2020-11-04T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0049",
+      "subject": "Frank Moore",
+      "predicate": "lives_in",
+      "object": "New York",
+      "start_time": "2020-11-04T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0050",
+      "subject": "API-Hub",
+      "predicate": "uses_python_version",
+      "object": "3.9",
+      "start_time": "2019-05-01T00:00:00Z",
+      "end_time": "2020-05-31T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0051",
+      "subject": "API-Hub",
+      "predicate": "uses_python_version",
+      "object": "3.11",
+      "start_time": "2020-05-31T00:00:00Z",
+      "end_time": "2021-06-24T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0052",
+      "subject": "API-Hub",
+      "predicate": "uses_python_version",
+      "object": "3.12",
+      "start_time": "2021-06-24T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0053",
+      "subject": "Storage-V1",
+      "predicate": "status",
+      "object": "active",
+      "start_time": "2018-05-01T00:00:00Z",
+      "end_time": "2019-02-26T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0054",
+      "subject": "Storage-V1",
+      "predicate": "status",
+      "object": "degraded",
+      "start_time": "2019-02-26T00:00:00Z",
+      "end_time": "2020-05-08T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0055",
+      "subject": "Storage-V1",
+      "predicate": "status",
+      "object": "deprecated",
+      "start_time": "2020-05-08T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.91
+    },
+    {
+      "row_id": "wd_0056",
+      "subject": "Grace Chen",
+      "predicate": "works_at",
+      "object": "CMU",
+      "start_time": "2016-03-01T00:00:00Z",
+      "end_time": "2017-06-14T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.95
+    },
+    {
+      "row_id": "wd_0057",
+      "subject": "Grace Chen",
+      "predicate": "works_at",
+      "object": "UW",
+      "start_time": "2017-06-14T00:00:00Z",
+      "end_time": "2018-09-27T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0058",
+      "subject": "Grace Chen",
+      "predicate": "works_at",
+      "object": "Google Research",
+      "start_time": "2018-09-27T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0059",
+      "subject": "Heidi Beck",
+      "predicate": "lives_in",
+      "object": "Munich",
+      "start_time": "2018-05-01T00:00:00Z",
+      "end_time": "2019-09-16T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0060",
+      "subject": "Heidi Beck",
+      "predicate": "lives_in",
+      "object": "Berlin",
+      "start_time": "2019-09-16T00:00:00Z",
+      "end_time": "2020-11-04T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.91
+    },
+    {
+      "row_id": "wd_0061",
+      "subject": "Heidi Beck",
+      "predicate": "lives_in",
+      "object": "Vienna",
+      "start_time": "2020-11-04T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0062",
+      "subject": "Worker-9",
+      "predicate": "runs_on_os",
+      "object": "Debian 10",
+      "start_time": "2017-05-01T00:00:00Z",
+      "end_time": "2018-06-19T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0063",
+      "subject": "Worker-9",
+      "predicate": "runs_on_os",
+      "object": "Debian 11",
+      "start_time": "2018-06-19T00:00:00Z",
+      "end_time": "2019-10-31T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0064",
+      "subject": "Worker-9",
+      "predicate": "runs_on_os",
+      "object": "Debian 12",
+      "start_time": "2019-10-31T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0065",
+      "subject": "BillingSvc",
+      "predicate": "owned_by",
+      "object": "FinOps",
+      "start_time": "2016-05-01T00:00:00Z",
+      "end_time": "2017-02-06T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.96
+    },
+    {
+      "row_id": "wd_0066",
+      "subject": "BillingSvc",
+      "predicate": "owned_by",
+      "object": "Payments",
+      "start_time": "2017-02-06T00:00:00Z",
+      "end_time": "2018-06-19T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0067",
+      "subject": "BillingSvc",
+      "predicate": "owned_by",
+      "object": "Core Commerce",
+      "start_time": "2018-06-19T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0068",
+      "subject": "Ivan Novak",
+      "predicate": "works_at",
+      "object": "CERN",
+      "start_time": "2017-01-01T00:00:00Z",
+      "end_time": "2018-02-07T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0069",
+      "subject": "Ivan Novak",
+      "predicate": "works_at",
+      "object": "EPFL",
+      "start_time": "2018-02-07T00:00:00Z",
+      "end_time": "2019-07-07T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0070",
+      "subject": "Ivan Novak",
+      "predicate": "works_at",
+      "object": "TU Munich",
+      "start_time": "2019-07-07T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0071",
+      "subject": "Judy Wu",
+      "predicate": "lives_in",
+      "object": "Taipei",
+      "start_time": "2019-04-01T00:00:00Z",
+      "end_time": "2020-06-17T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0072",
+      "subject": "Judy Wu",
+      "predicate": "lives_in",
+      "object": "Singapore",
+      "start_time": "2020-06-17T00:00:00Z",
+      "end_time": "2021-06-23T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0073",
+      "subject": "Judy Wu",
+      "predicate": "lives_in",
+      "object": "Sydney",
+      "start_time": "2021-06-23T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0074",
+      "subject": "CacheCluster",
+      "predicate": "uses_database",
+      "object": "Redis 5",
+      "start_time": "2017-05-01T00:00:00Z",
+      "end_time": "2018-03-01T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0075",
+      "subject": "CacheCluster",
+      "predicate": "uses_database",
+      "object": "Redis 6",
+      "start_time": "2018-03-01T00:00:00Z",
+      "end_time": "2018-10-30T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.95
+    },
+    {
+      "row_id": "wd_0076",
+      "subject": "CacheCluster",
+      "predicate": "uses_database",
+      "object": "Redis 7",
+      "start_time": "2018-10-30T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0077",
+      "subject": "IngestSvc",
+      "predicate": "has_port",
+      "object": "9000",
+      "start_time": "2016-06-01T00:00:00Z",
+      "end_time": "2017-02-22T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0078",
+      "subject": "IngestSvc",
+      "predicate": "has_port",
+      "object": "9090",
+      "start_time": "2017-02-22T00:00:00Z",
+      "end_time": "2018-06-12T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0079",
+      "subject": "IngestSvc",
+      "predicate": "has_port",
+      "object": "9443",
+      "start_time": "2018-06-12T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0080",
+      "subject": "Mallory Fox",
+      "predicate": "works_at",
+      "object": "NYU",
+      "start_time": "2017-04-01T00:00:00Z",
+      "end_time": "2018-05-21T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0081",
+      "subject": "Mallory Fox",
+      "predicate": "works_at",
+      "object": "Columbia",
+      "start_time": "2018-05-21T00:00:00Z",
+      "end_time": "2019-04-24T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0082",
+      "subject": "Mallory Fox",
+      "predicate": "works_at",
+      "object": "Cornell",
+      "start_time": "2019-04-24T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0083",
+      "subject": "TechCorp #1",
+      "predicate": "owned_by",
+      "object": "Founder Group",
+      "start_time": "2016-04-01T00:00:00Z",
+      "end_time": "2017-06-07T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.91
+    },
+    {
+      "row_id": "wd_0084",
+      "subject": "TechCorp #1",
+      "predicate": "owned_by",
+      "object": "Alpha Capital",
+      "start_time": "2017-06-07T00:00:00Z",
+      "end_time": "2018-05-02T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.95
+    },
+    {
+      "row_id": "wd_0085",
+      "subject": "TechCorp #1",
+      "predicate": "owned_by",
+      "object": "Global Holdings",
+      "start_time": "2018-05-02T00:00:00Z",
+      "end_time": "2019-07-08T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0086",
+      "subject": "TechCorp #1",
+      "predicate": "owned_by",
+      "object": "Public Float",
+      "start_time": "2019-07-08T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0087",
+      "subject": "CloudOS #1",
+      "predicate": "uses_python_version",
+      "object": "3.8",
+      "start_time": "2018-05-01T00:00:00Z",
+      "end_time": "2019-06-09T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0088",
+      "subject": "CloudOS #1",
+      "predicate": "uses_python_version",
+      "object": "3.10",
+      "start_time": "2019-06-09T00:00:00Z",
+      "end_time": "2020-08-16T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0089",
+      "subject": "CloudOS #1",
+      "predicate": "uses_python_version",
+      "object": "3.11",
+      "start_time": "2020-08-16T00:00:00Z",
+      "end_time": "2021-10-28T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0090",
+      "subject": "CloudOS #1",
+      "predicate": "uses_python_version",
+      "object": "3.12",
+      "start_time": "2021-10-28T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0091",
+      "subject": "MetroCity #1",
+      "predicate": "hosted_in_region",
+      "object": "region-north",
+      "start_time": "2018-02-01T00:00:00Z",
+      "end_time": "2019-05-15T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0092",
+      "subject": "MetroCity #1",
+      "predicate": "hosted_in_region",
+      "object": "region-central",
+      "start_time": "2019-05-15T00:00:00Z",
+      "end_time": "2020-08-21T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0093",
+      "subject": "MetroCity #1",
+      "predicate": "hosted_in_region",
+      "object": "region-metro-1",
+      "start_time": "2020-08-21T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0094",
+      "subject": "Alice Vance #1",
+      "predicate": "works_at",
+      "object": "MIT",
+      "start_time": "2019-05-01T00:00:00Z",
+      "end_time": "2020-05-15T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0095",
+      "subject": "Alice Vance #1",
+      "predicate": "works_at",
+      "object": "CERN",
+      "start_time": "2020-05-15T00:00:00Z",
+      "end_time": "2021-02-03T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0096",
+      "subject": "Alice Vance #1",
+      "predicate": "works_at",
+      "object": "ETH Zurich",
+      "start_time": "2021-02-03T00:00:00Z",
+      "end_time": "2021-10-11T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0097",
+      "subject": "Alice Vance #1",
+      "predicate": "works_at",
+      "object": "Max Planck Institute",
+      "start_time": "2021-10-11T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0098",
+      "subject": "Bob Patel #1",
+      "predicate": "lives_in",
+      "object": "Boston",
+      "start_time": "2019-05-01T00:00:00Z",
+      "end_time": "2020-01-17T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.91
+    },
+    {
+      "row_id": "wd_0099",
+      "subject": "Bob Patel #1",
+      "predicate": "lives_in",
+      "object": "London",
+      "start_time": "2020-01-17T00:00:00Z",
+      "end_time": "2021-06-17T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0100",
+      "subject": "Bob Patel #1",
+      "predicate": "lives_in",
+      "object": "Zurich",
+      "start_time": "2021-06-17T00:00:00Z",
+      "end_time": "2022-08-20T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.95
+    },
+    {
+      "row_id": "wd_0101",
+      "subject": "Bob Patel #1",
+      "predicate": "lives_in",
+      "object": "Singapore",
+      "start_time": "2022-08-20T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0102",
+      "subject": "CoreDB #1",
+      "predicate": "uses_database",
+      "object": "PostgreSQL 12",
+      "start_time": "2016-04-01T00:00:00Z",
+      "end_time": "2017-08-12T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.95
+    },
+    {
+      "row_id": "wd_0103",
+      "subject": "CoreDB #1",
+      "predicate": "uses_database",
+      "object": "PostgreSQL 14",
+      "start_time": "2017-08-12T00:00:00Z",
+      "end_time": "2018-09-03T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0104",
+      "subject": "CoreDB #1",
+      "predicate": "uses_database",
+      "object": "PostgreSQL 16",
+      "start_time": "2018-09-03T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0105",
+      "subject": "Gateway-1 #1",
+      "predicate": "runs_on_os",
+      "object": "Ubuntu 18.04",
+      "start_time": "2019-02-01T00:00:00Z",
+      "end_time": "2019-10-31T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.95
+    },
+    {
+      "row_id": "wd_0106",
+      "subject": "Gateway-1 #1",
+      "predicate": "runs_on_os",
+      "object": "Ubuntu 20.04",
+      "start_time": "2019-10-31T00:00:00Z",
+      "end_time": "2020-11-19T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0107",
+      "subject": "Gateway-1 #1",
+      "predicate": "runs_on_os",
+      "object": "Ubuntu 22.04",
+      "start_time": "2020-11-19T00:00:00Z",
+      "end_time": "2022-02-15T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0108",
+      "subject": "Gateway-1 #1",
+      "predicate": "runs_on_os",
+      "object": "Ubuntu 24.04",
+      "start_time": "2022-02-15T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0109",
+      "subject": "Service-Alpha #1",
+      "predicate": "status",
+      "object": "beta",
+      "start_time": "2019-06-01T00:00:00Z",
+      "end_time": "2020-04-20T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0110",
+      "subject": "Service-Alpha #1",
+      "predicate": "status",
+      "object": "active",
+      "start_time": "2020-04-20T00:00:00Z",
+      "end_time": "2021-05-02T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.91
+    },
+    {
+      "row_id": "wd_0111",
+      "subject": "Service-Alpha #1",
+      "predicate": "status",
+      "object": "maintenance",
+      "start_time": "2021-05-02T00:00:00Z",
+      "end_time": "2022-09-25T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0112",
+      "subject": "Service-Alpha #1",
+      "predicate": "status",
+      "object": "retired",
+      "start_time": "2022-09-25T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.91
+    },
+    {
+      "row_id": "wd_0113",
+      "subject": "Carol Kim #1",
+      "predicate": "works_at",
+      "object": "Stanford",
+      "start_time": "2019-02-01T00:00:00Z",
+      "end_time": "2020-02-20T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.91
+    },
+    {
+      "row_id": "wd_0114",
+      "subject": "Carol Kim #1",
+      "predicate": "works_at",
+      "object": "Berkeley",
+      "start_time": "2020-02-20T00:00:00Z",
+      "end_time": "2020-12-08T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0115",
+      "subject": "Carol Kim #1",
+      "predicate": "works_at",
+      "object": "DeepMind",
+      "start_time": "2020-12-08T00:00:00Z",
+      "end_time": "2022-05-11T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0116",
+      "subject": "Carol Kim #1",
+      "predicate": "works_at",
+      "object": "Anthropic",
+      "start_time": "2022-05-11T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.91
+    },
+    {
+      "row_id": "wd_0117",
+      "subject": "Dan Lee #1",
+      "predicate": "lives_in",
+      "object": "Seoul",
+      "start_time": "2016-06-01T00:00:00Z",
+      "end_time": "2017-08-15T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0118",
+      "subject": "Dan Lee #1",
+      "predicate": "lives_in",
+      "object": "Tokyo",
+      "start_time": "2017-08-15T00:00:00Z",
+      "end_time": "2018-11-27T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0119",
+      "subject": "Dan Lee #1",
+      "predicate": "lives_in",
+      "object": "San Francisco",
+      "start_time": "2018-11-27T00:00:00Z",
+      "end_time": "2020-03-02T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0120",
+      "subject": "Dan Lee #1",
+      "predicate": "lives_in",
+      "object": "Seattle",
+      "start_time": "2020-03-02T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.91
+    },
+    {
+      "row_id": "wd_0121",
+      "subject": "EdgeNode-1 #1",
+      "predicate": "has_port",
+      "object": "8000",
+      "start_time": "2017-04-01T00:00:00Z",
+      "end_time": "2018-02-03T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0122",
+      "subject": "EdgeNode-1 #1",
+      "predicate": "has_port",
+      "object": "8080",
+      "start_time": "2018-02-03T00:00:00Z",
+      "end_time": "2019-01-17T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.96
+    },
+    {
+      "row_id": "wd_0123",
+      "subject": "EdgeNode-1 #1",
+      "predicate": "has_port",
+      "object": "8443",
+      "start_time": "2019-01-17T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0124",
+      "subject": "DataLake #1",
+      "predicate": "owned_by",
+      "object": "Analytics Team",
+      "start_time": "2017-01-01T00:00:00Z",
+      "end_time": "2018-03-23T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.95
+    },
+    {
+      "row_id": "wd_0125",
+      "subject": "DataLake #1",
+      "predicate": "owned_by",
+      "object": "Platform Team",
+      "start_time": "2018-03-23T00:00:00Z",
+      "end_time": "2018-11-23T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0126",
+      "subject": "DataLake #1",
+      "predicate": "owned_by",
+      "object": "AI Infra",
+      "start_time": "2018-11-23T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.91
+    },
+    {
+      "row_id": "wd_0127",
+      "subject": "Eve Adams #1",
+      "predicate": "works_at",
+      "object": "Oxford",
+      "start_time": "2016-02-01T00:00:00Z",
+      "end_time": "2017-05-09T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0128",
+      "subject": "Eve Adams #1",
+      "predicate": "works_at",
+      "object": "Cambridge",
+      "start_time": "2017-05-09T00:00:00Z",
+      "end_time": "2018-04-09T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0129",
+      "subject": "Eve Adams #1",
+      "predicate": "works_at",
+      "object": "Alan Turing Institute",
+      "start_time": "2018-04-09T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0130",
+      "subject": "Frank Moore #1",
+      "predicate": "lives_in",
+      "object": "Chicago",
+      "start_time": "2018-02-01T00:00:00Z",
+      "end_time": "2019-06-19T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.86
+    },
+    {
+      "row_id": "wd_0131",
+      "subject": "Frank Moore #1",
+      "predicate": "lives_in",
+      "object": "Austin",
+      "start_time": "2019-06-19T00:00:00Z",
+      "end_time": "2020-08-17T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0132",
+      "subject": "Frank Moore #1",
+      "predicate": "lives_in",
+      "object": "New York",
+      "start_time": "2020-08-17T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0133",
+      "subject": "API-Hub #1",
+      "predicate": "uses_python_version",
+      "object": "3.9",
+      "start_time": "2017-05-01T00:00:00Z",
+      "end_time": "2018-08-06T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0134",
+      "subject": "API-Hub #1",
+      "predicate": "uses_python_version",
+      "object": "3.11",
+      "start_time": "2018-08-06T00:00:00Z",
+      "end_time": "2019-07-08T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0135",
+      "subject": "API-Hub #1",
+      "predicate": "uses_python_version",
+      "object": "3.12",
+      "start_time": "2019-07-08T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.95
+    },
+    {
+      "row_id": "wd_0136",
+      "subject": "Storage-V1 #1",
+      "predicate": "status",
+      "object": "active",
+      "start_time": "2018-02-01T00:00:00Z",
+      "end_time": "2019-05-30T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0137",
+      "subject": "Storage-V1 #1",
+      "predicate": "status",
+      "object": "degraded",
+      "start_time": "2019-05-30T00:00:00Z",
+      "end_time": "2020-03-19T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0138",
+      "subject": "Storage-V1 #1",
+      "predicate": "status",
+      "object": "deprecated",
+      "start_time": "2020-03-19T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.95
+    },
+    {
+      "row_id": "wd_0139",
+      "subject": "Grace Chen #1",
+      "predicate": "works_at",
+      "object": "CMU",
+      "start_time": "2018-05-01T00:00:00Z",
+      "end_time": "2019-01-04T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0140",
+      "subject": "Grace Chen #1",
+      "predicate": "works_at",
+      "object": "UW",
+      "start_time": "2019-01-04T00:00:00Z",
+      "end_time": "2020-02-28T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0141",
+      "subject": "Grace Chen #1",
+      "predicate": "works_at",
+      "object": "Google Research",
+      "start_time": "2020-02-28T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0142",
+      "subject": "Heidi Beck #1",
+      "predicate": "lives_in",
+      "object": "Munich",
+      "start_time": "2016-01-01T00:00:00Z",
+      "end_time": "2017-05-15T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0143",
+      "subject": "Heidi Beck #1",
+      "predicate": "lives_in",
+      "object": "Berlin",
+      "start_time": "2017-05-15T00:00:00Z",
+      "end_time": "2018-02-27T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0144",
+      "subject": "Heidi Beck #1",
+      "predicate": "lives_in",
+      "object": "Vienna",
+      "start_time": "2018-02-27T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0145",
+      "subject": "Worker-9 #1",
+      "predicate": "runs_on_os",
+      "object": "Debian 10",
+      "start_time": "2017-04-01T00:00:00Z",
+      "end_time": "2018-02-27T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0146",
+      "subject": "Worker-9 #1",
+      "predicate": "runs_on_os",
+      "object": "Debian 11",
+      "start_time": "2018-02-27T00:00:00Z",
+      "end_time": "2019-06-25T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0147",
+      "subject": "Worker-9 #1",
+      "predicate": "runs_on_os",
+      "object": "Debian 12",
+      "start_time": "2019-06-25T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0148",
+      "subject": "BillingSvc #1",
+      "predicate": "owned_by",
+      "object": "FinOps",
+      "start_time": "2016-03-01T00:00:00Z",
+      "end_time": "2016-11-12T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0149",
+      "subject": "BillingSvc #1",
+      "predicate": "owned_by",
+      "object": "Payments",
+      "start_time": "2016-11-12T00:00:00Z",
+      "end_time": "2017-10-30T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.91
+    },
+    {
+      "row_id": "wd_0150",
+      "subject": "BillingSvc #1",
+      "predicate": "owned_by",
+      "object": "Core Commerce",
+      "start_time": "2017-10-30T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0151",
+      "subject": "Ivan Novak #1",
+      "predicate": "works_at",
+      "object": "CERN",
+      "start_time": "2016-01-01T00:00:00Z",
+      "end_time": "2016-11-13T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0152",
+      "subject": "Ivan Novak #1",
+      "predicate": "works_at",
+      "object": "EPFL",
+      "start_time": "2016-11-13T00:00:00Z",
+      "end_time": "2017-08-26T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0153",
+      "subject": "Ivan Novak #1",
+      "predicate": "works_at",
+      "object": "TU Munich",
+      "start_time": "2017-08-26T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0154",
+      "subject": "Judy Wu #1",
+      "predicate": "lives_in",
+      "object": "Taipei",
+      "start_time": "2017-02-01T00:00:00Z",
+      "end_time": "2018-01-27T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0155",
+      "subject": "Judy Wu #1",
+      "predicate": "lives_in",
+      "object": "Singapore",
+      "start_time": "2018-01-27T00:00:00Z",
+      "end_time": "2019-03-17T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0156",
+      "subject": "Judy Wu #1",
+      "predicate": "lives_in",
+      "object": "Sydney",
+      "start_time": "2019-03-17T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0157",
+      "subject": "CacheCluster #1",
+      "predicate": "uses_database",
+      "object": "Redis 5",
+      "start_time": "2018-03-01T00:00:00Z",
+      "end_time": "2019-05-20T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0158",
+      "subject": "CacheCluster #1",
+      "predicate": "uses_database",
+      "object": "Redis 6",
+      "start_time": "2019-05-20T00:00:00Z",
+      "end_time": "2020-05-11T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0159",
+      "subject": "CacheCluster #1",
+      "predicate": "uses_database",
+      "object": "Redis 7",
+      "start_time": "2020-05-11T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0160",
+      "subject": "IngestSvc #1",
+      "predicate": "has_port",
+      "object": "9000",
+      "start_time": "2016-02-01T00:00:00Z",
+      "end_time": "2017-02-22T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0161",
+      "subject": "IngestSvc #1",
+      "predicate": "has_port",
+      "object": "9090",
+      "start_time": "2017-02-22T00:00:00Z",
+      "end_time": "2017-10-20T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0162",
+      "subject": "IngestSvc #1",
+      "predicate": "has_port",
+      "object": "9443",
+      "start_time": "2017-10-20T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0163",
+      "subject": "Mallory Fox #1",
+      "predicate": "works_at",
+      "object": "NYU",
+      "start_time": "2019-05-01T00:00:00Z",
+      "end_time": "2020-07-02T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0164",
+      "subject": "Mallory Fox #1",
+      "predicate": "works_at",
+      "object": "Columbia",
+      "start_time": "2020-07-02T00:00:00Z",
+      "end_time": "2021-05-04T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0165",
+      "subject": "Mallory Fox #1",
+      "predicate": "works_at",
+      "object": "Cornell",
+      "start_time": "2021-05-04T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0166",
+      "subject": "TechCorp #2",
+      "predicate": "owned_by",
+      "object": "Founder Group",
+      "start_time": "2018-03-01T00:00:00Z",
+      "end_time": "2018-10-28T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0167",
+      "subject": "TechCorp #2",
+      "predicate": "owned_by",
+      "object": "Alpha Capital",
+      "start_time": "2018-10-28T00:00:00Z",
+      "end_time": "2020-03-10T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0168",
+      "subject": "TechCorp #2",
+      "predicate": "owned_by",
+      "object": "Global Holdings",
+      "start_time": "2020-03-10T00:00:00Z",
+      "end_time": "2021-04-04T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0169",
+      "subject": "TechCorp #2",
+      "predicate": "owned_by",
+      "object": "Public Float",
+      "start_time": "2021-04-04T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0170",
+      "subject": "CloudOS #2",
+      "predicate": "uses_python_version",
+      "object": "3.8",
+      "start_time": "2019-01-01T00:00:00Z",
+      "end_time": "2020-05-28T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0171",
+      "subject": "CloudOS #2",
+      "predicate": "uses_python_version",
+      "object": "3.10",
+      "start_time": "2020-05-28T00:00:00Z",
+      "end_time": "2021-02-28T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0172",
+      "subject": "CloudOS #2",
+      "predicate": "uses_python_version",
+      "object": "3.11",
+      "start_time": "2021-02-28T00:00:00Z",
+      "end_time": "2022-04-27T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0173",
+      "subject": "CloudOS #2",
+      "predicate": "uses_python_version",
+      "object": "3.12",
+      "start_time": "2022-04-27T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0174",
+      "subject": "MetroCity #2",
+      "predicate": "hosted_in_region",
+      "object": "region-north",
+      "start_time": "2017-04-01T00:00:00Z",
+      "end_time": "2017-12-10T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0175",
+      "subject": "MetroCity #2",
+      "predicate": "hosted_in_region",
+      "object": "region-central",
+      "start_time": "2017-12-10T00:00:00Z",
+      "end_time": "2018-08-22T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0176",
+      "subject": "MetroCity #2",
+      "predicate": "hosted_in_region",
+      "object": "region-metro-1",
+      "start_time": "2018-08-22T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0177",
+      "subject": "Alice Vance #2",
+      "predicate": "works_at",
+      "object": "MIT",
+      "start_time": "2018-02-01T00:00:00Z",
+      "end_time": "2018-11-19T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0178",
+      "subject": "Alice Vance #2",
+      "predicate": "works_at",
+      "object": "CERN",
+      "start_time": "2018-11-19T00:00:00Z",
+      "end_time": "2019-09-06T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0179",
+      "subject": "Alice Vance #2",
+      "predicate": "works_at",
+      "object": "ETH Zurich",
+      "start_time": "2019-09-06T00:00:00Z",
+      "end_time": "2020-06-09T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0180",
+      "subject": "Alice Vance #2",
+      "predicate": "works_at",
+      "object": "Max Planck Institute",
+      "start_time": "2020-06-09T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0181",
+      "subject": "Bob Patel #2",
+      "predicate": "lives_in",
+      "object": "Boston",
+      "start_time": "2018-04-01T00:00:00Z",
+      "end_time": "2019-01-13T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0182",
+      "subject": "Bob Patel #2",
+      "predicate": "lives_in",
+      "object": "London",
+      "start_time": "2019-01-13T00:00:00Z",
+      "end_time": "2020-06-01T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0183",
+      "subject": "Bob Patel #2",
+      "predicate": "lives_in",
+      "object": "Zurich",
+      "start_time": "2020-06-01T00:00:00Z",
+      "end_time": "2021-03-29T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0184",
+      "subject": "Bob Patel #2",
+      "predicate": "lives_in",
+      "object": "Singapore",
+      "start_time": "2021-03-29T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.96
+    },
+    {
+      "row_id": "wd_0185",
+      "subject": "CoreDB #2",
+      "predicate": "uses_database",
+      "object": "PostgreSQL 12",
+      "start_time": "2018-03-01T00:00:00Z",
+      "end_time": "2019-04-02T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0186",
+      "subject": "CoreDB #2",
+      "predicate": "uses_database",
+      "object": "PostgreSQL 14",
+      "start_time": "2019-04-02T00:00:00Z",
+      "end_time": "2020-03-27T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.86
+    },
+    {
+      "row_id": "wd_0187",
+      "subject": "CoreDB #2",
+      "predicate": "uses_database",
+      "object": "PostgreSQL 16",
+      "start_time": "2020-03-27T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0188",
+      "subject": "Gateway-1 #2",
+      "predicate": "runs_on_os",
+      "object": "Ubuntu 18.04",
+      "start_time": "2019-04-01T00:00:00Z",
+      "end_time": "2020-05-28T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.95
+    },
+    {
+      "row_id": "wd_0189",
+      "subject": "Gateway-1 #2",
+      "predicate": "runs_on_os",
+      "object": "Ubuntu 20.04",
+      "start_time": "2020-05-28T00:00:00Z",
+      "end_time": "2021-04-25T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0190",
+      "subject": "Gateway-1 #2",
+      "predicate": "runs_on_os",
+      "object": "Ubuntu 22.04",
+      "start_time": "2021-04-25T00:00:00Z",
+      "end_time": "2022-02-26T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0191",
+      "subject": "Gateway-1 #2",
+      "predicate": "runs_on_os",
+      "object": "Ubuntu 24.04",
+      "start_time": "2022-02-26T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0192",
+      "subject": "Service-Alpha #2",
+      "predicate": "status",
+      "object": "beta",
+      "start_time": "2016-04-01T00:00:00Z",
+      "end_time": "2017-02-01T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0193",
+      "subject": "Service-Alpha #2",
+      "predicate": "status",
+      "object": "active",
+      "start_time": "2017-02-01T00:00:00Z",
+      "end_time": "2017-11-10T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0194",
+      "subject": "Service-Alpha #2",
+      "predicate": "status",
+      "object": "maintenance",
+      "start_time": "2017-11-10T00:00:00Z",
+      "end_time": "2018-11-21T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0195",
+      "subject": "Service-Alpha #2",
+      "predicate": "status",
+      "object": "retired",
+      "start_time": "2018-11-21T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0196",
+      "subject": "Carol Kim #2",
+      "predicate": "works_at",
+      "object": "Stanford",
+      "start_time": "2016-01-01T00:00:00Z",
+      "end_time": "2016-10-29T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0197",
+      "subject": "Carol Kim #2",
+      "predicate": "works_at",
+      "object": "Berkeley",
+      "start_time": "2016-10-29T00:00:00Z",
+      "end_time": "2018-01-13T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0198",
+      "subject": "Carol Kim #2",
+      "predicate": "works_at",
+      "object": "DeepMind",
+      "start_time": "2018-01-13T00:00:00Z",
+      "end_time": "2018-10-07T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0199",
+      "subject": "Carol Kim #2",
+      "predicate": "works_at",
+      "object": "Anthropic",
+      "start_time": "2018-10-07T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0200",
+      "subject": "Dan Lee #2",
+      "predicate": "lives_in",
+      "object": "Seoul",
+      "start_time": "2018-03-01T00:00:00Z",
+      "end_time": "2019-08-03T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0201",
+      "subject": "Dan Lee #2",
+      "predicate": "lives_in",
+      "object": "Tokyo",
+      "start_time": "2019-08-03T00:00:00Z",
+      "end_time": "2020-09-19T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.96
+    },
+    {
+      "row_id": "wd_0202",
+      "subject": "Dan Lee #2",
+      "predicate": "lives_in",
+      "object": "San Francisco",
+      "start_time": "2020-09-19T00:00:00Z",
+      "end_time": "2021-07-30T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0203",
+      "subject": "Dan Lee #2",
+      "predicate": "lives_in",
+      "object": "Seattle",
+      "start_time": "2021-07-30T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0204",
+      "subject": "EdgeNode-1 #2",
+      "predicate": "has_port",
+      "object": "8000",
+      "start_time": "2019-01-01T00:00:00Z",
+      "end_time": "2020-04-01T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0205",
+      "subject": "EdgeNode-1 #2",
+      "predicate": "has_port",
+      "object": "8080",
+      "start_time": "2020-04-01T00:00:00Z",
+      "end_time": "2021-02-13T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0206",
+      "subject": "EdgeNode-1 #2",
+      "predicate": "has_port",
+      "object": "8443",
+      "start_time": "2021-02-13T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.91
+    },
+    {
+      "row_id": "wd_0207",
+      "subject": "DataLake #2",
+      "predicate": "owned_by",
+      "object": "Analytics Team",
+      "start_time": "2016-04-01T00:00:00Z",
+      "end_time": "2017-03-04T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0208",
+      "subject": "DataLake #2",
+      "predicate": "owned_by",
+      "object": "Platform Team",
+      "start_time": "2017-03-04T00:00:00Z",
+      "end_time": "2018-06-09T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0209",
+      "subject": "DataLake #2",
+      "predicate": "owned_by",
+      "object": "AI Infra",
+      "start_time": "2018-06-09T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0210",
+      "subject": "Eve Adams #2",
+      "predicate": "works_at",
+      "object": "Oxford",
+      "start_time": "2017-01-01T00:00:00Z",
+      "end_time": "2018-04-10T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.86
+    },
+    {
+      "row_id": "wd_0211",
+      "subject": "Eve Adams #2",
+      "predicate": "works_at",
+      "object": "Cambridge",
+      "start_time": "2018-04-10T00:00:00Z",
+      "end_time": "2019-09-05T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.95
+    },
+    {
+      "row_id": "wd_0212",
+      "subject": "Eve Adams #2",
+      "predicate": "works_at",
+      "object": "Alan Turing Institute",
+      "start_time": "2019-09-05T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0213",
+      "subject": "Frank Moore #2",
+      "predicate": "lives_in",
+      "object": "Chicago",
+      "start_time": "2016-02-01T00:00:00Z",
+      "end_time": "2017-06-23T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0214",
+      "subject": "Frank Moore #2",
+      "predicate": "lives_in",
+      "object": "Austin",
+      "start_time": "2017-06-23T00:00:00Z",
+      "end_time": "2018-03-15T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0215",
+      "subject": "Frank Moore #2",
+      "predicate": "lives_in",
+      "object": "New York",
+      "start_time": "2018-03-15T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0216",
+      "subject": "API-Hub #2",
+      "predicate": "uses_python_version",
+      "object": "3.9",
+      "start_time": "2018-06-01T00:00:00Z",
+      "end_time": "2019-04-30T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0217",
+      "subject": "API-Hub #2",
+      "predicate": "uses_python_version",
+      "object": "3.11",
+      "start_time": "2019-04-30T00:00:00Z",
+      "end_time": "2020-07-20T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.96
+    },
+    {
+      "row_id": "wd_0218",
+      "subject": "API-Hub #2",
+      "predicate": "uses_python_version",
+      "object": "3.12",
+      "start_time": "2020-07-20T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0219",
+      "subject": "Storage-V1 #2",
+      "predicate": "status",
+      "object": "active",
+      "start_time": "2017-02-01T00:00:00Z",
+      "end_time": "2017-12-07T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0220",
+      "subject": "Storage-V1 #2",
+      "predicate": "status",
+      "object": "degraded",
+      "start_time": "2017-12-07T00:00:00Z",
+      "end_time": "2019-01-05T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0221",
+      "subject": "Storage-V1 #2",
+      "predicate": "status",
+      "object": "deprecated",
+      "start_time": "2019-01-05T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0222",
+      "subject": "Grace Chen #2",
+      "predicate": "works_at",
+      "object": "CMU",
+      "start_time": "2018-04-01T00:00:00Z",
+      "end_time": "2019-03-01T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.91
+    },
+    {
+      "row_id": "wd_0223",
+      "subject": "Grace Chen #2",
+      "predicate": "works_at",
+      "object": "UW",
+      "start_time": "2019-03-01T00:00:00Z",
+      "end_time": "2019-12-12T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.96
+    },
+    {
+      "row_id": "wd_0224",
+      "subject": "Grace Chen #2",
+      "predicate": "works_at",
+      "object": "Google Research",
+      "start_time": "2019-12-12T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.95
+    },
+    {
+      "row_id": "wd_0225",
+      "subject": "Heidi Beck #2",
+      "predicate": "lives_in",
+      "object": "Munich",
+      "start_time": "2017-05-01T00:00:00Z",
+      "end_time": "2018-02-16T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.91
+    },
+    {
+      "row_id": "wd_0226",
+      "subject": "Heidi Beck #2",
+      "predicate": "lives_in",
+      "object": "Berlin",
+      "start_time": "2018-02-16T00:00:00Z",
+      "end_time": "2019-02-17T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0227",
+      "subject": "Heidi Beck #2",
+      "predicate": "lives_in",
+      "object": "Vienna",
+      "start_time": "2019-02-17T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.86
+    },
+    {
+      "row_id": "wd_0228",
+      "subject": "Worker-9 #2",
+      "predicate": "runs_on_os",
+      "object": "Debian 10",
+      "start_time": "2018-04-01T00:00:00Z",
+      "end_time": "2019-06-06T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0229",
+      "subject": "Worker-9 #2",
+      "predicate": "runs_on_os",
+      "object": "Debian 11",
+      "start_time": "2019-06-06T00:00:00Z",
+      "end_time": "2020-06-25T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0230",
+      "subject": "Worker-9 #2",
+      "predicate": "runs_on_os",
+      "object": "Debian 12",
+      "start_time": "2020-06-25T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0231",
+      "subject": "BillingSvc #2",
+      "predicate": "owned_by",
+      "object": "FinOps",
+      "start_time": "2016-03-01T00:00:00Z",
+      "end_time": "2016-11-22T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0232",
+      "subject": "BillingSvc #2",
+      "predicate": "owned_by",
+      "object": "Payments",
+      "start_time": "2016-11-22T00:00:00Z",
+      "end_time": "2018-03-28T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0233",
+      "subject": "BillingSvc #2",
+      "predicate": "owned_by",
+      "object": "Core Commerce",
+      "start_time": "2018-03-28T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0234",
+      "subject": "Ivan Novak #2",
+      "predicate": "works_at",
+      "object": "CERN",
+      "start_time": "2016-06-01T00:00:00Z",
+      "end_time": "2017-03-05T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0235",
+      "subject": "Ivan Novak #2",
+      "predicate": "works_at",
+      "object": "EPFL",
+      "start_time": "2017-03-05T00:00:00Z",
+      "end_time": "2018-05-15T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.96
+    },
+    {
+      "row_id": "wd_0236",
+      "subject": "Ivan Novak #2",
+      "predicate": "works_at",
+      "object": "TU Munich",
+      "start_time": "2018-05-15T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0237",
+      "subject": "Judy Wu #2",
+      "predicate": "lives_in",
+      "object": "Taipei",
+      "start_time": "2016-04-01T00:00:00Z",
+      "end_time": "2017-08-23T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0238",
+      "subject": "Judy Wu #2",
+      "predicate": "lives_in",
+      "object": "Singapore",
+      "start_time": "2017-08-23T00:00:00Z",
+      "end_time": "2019-01-13T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.91
+    },
+    {
+      "row_id": "wd_0239",
+      "subject": "Judy Wu #2",
+      "predicate": "lives_in",
+      "object": "Sydney",
+      "start_time": "2019-01-13T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.95
+    },
+    {
+      "row_id": "wd_0240",
+      "subject": "CacheCluster #2",
+      "predicate": "uses_database",
+      "object": "Redis 5",
+      "start_time": "2019-06-01T00:00:00Z",
+      "end_time": "2020-06-11T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0241",
+      "subject": "CacheCluster #2",
+      "predicate": "uses_database",
+      "object": "Redis 6",
+      "start_time": "2020-06-11T00:00:00Z",
+      "end_time": "2021-10-10T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0242",
+      "subject": "CacheCluster #2",
+      "predicate": "uses_database",
+      "object": "Redis 7",
+      "start_time": "2021-10-10T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0243",
+      "subject": "IngestSvc #2",
+      "predicate": "has_port",
+      "object": "9000",
+      "start_time": "2016-06-01T00:00:00Z",
+      "end_time": "2017-10-18T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0244",
+      "subject": "IngestSvc #2",
+      "predicate": "has_port",
+      "object": "9090",
+      "start_time": "2017-10-18T00:00:00Z",
+      "end_time": "2018-08-27T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0245",
+      "subject": "IngestSvc #2",
+      "predicate": "has_port",
+      "object": "9443",
+      "start_time": "2018-08-27T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0246",
+      "subject": "Mallory Fox #2",
+      "predicate": "works_at",
+      "object": "NYU",
+      "start_time": "2017-06-01T00:00:00Z",
+      "end_time": "2018-08-19T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0247",
+      "subject": "Mallory Fox #2",
+      "predicate": "works_at",
+      "object": "Columbia",
+      "start_time": "2018-08-19T00:00:00Z",
+      "end_time": "2019-07-16T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0248",
+      "subject": "Mallory Fox #2",
+      "predicate": "works_at",
+      "object": "Cornell",
+      "start_time": "2019-07-16T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.91
+    },
+    {
+      "row_id": "wd_0249",
+      "subject": "TechCorp #3",
+      "predicate": "owned_by",
+      "object": "Founder Group",
+      "start_time": "2017-04-01T00:00:00Z",
+      "end_time": "2018-08-10T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0250",
+      "subject": "TechCorp #3",
+      "predicate": "owned_by",
+      "object": "Alpha Capital",
+      "start_time": "2018-08-10T00:00:00Z",
+      "end_time": "2019-12-03T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0251",
+      "subject": "TechCorp #3",
+      "predicate": "owned_by",
+      "object": "Global Holdings",
+      "start_time": "2019-12-03T00:00:00Z",
+      "end_time": "2021-01-25T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.96
+    },
+    {
+      "row_id": "wd_0252",
+      "subject": "TechCorp #3",
+      "predicate": "owned_by",
+      "object": "Public Float",
+      "start_time": "2021-01-25T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0253",
+      "subject": "CloudOS #3",
+      "predicate": "uses_python_version",
+      "object": "3.8",
+      "start_time": "2017-01-01T00:00:00Z",
+      "end_time": "2018-04-04T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0254",
+      "subject": "CloudOS #3",
+      "predicate": "uses_python_version",
+      "object": "3.10",
+      "start_time": "2018-04-04T00:00:00Z",
+      "end_time": "2019-07-29T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0255",
+      "subject": "CloudOS #3",
+      "predicate": "uses_python_version",
+      "object": "3.11",
+      "start_time": "2019-07-29T00:00:00Z",
+      "end_time": "2020-04-18T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0256",
+      "subject": "CloudOS #3",
+      "predicate": "uses_python_version",
+      "object": "3.12",
+      "start_time": "2020-04-18T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0257",
+      "subject": "MetroCity #3",
+      "predicate": "hosted_in_region",
+      "object": "region-north",
+      "start_time": "2018-04-01T00:00:00Z",
+      "end_time": "2019-07-22T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.86
+    },
+    {
+      "row_id": "wd_0258",
+      "subject": "MetroCity #3",
+      "predicate": "hosted_in_region",
+      "object": "region-central",
+      "start_time": "2019-07-22T00:00:00Z",
+      "end_time": "2020-04-06T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0259",
+      "subject": "MetroCity #3",
+      "predicate": "hosted_in_region",
+      "object": "region-metro-1",
+      "start_time": "2020-04-06T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0260",
+      "subject": "Alice Vance #3",
+      "predicate": "works_at",
+      "object": "MIT",
+      "start_time": "2017-06-01T00:00:00Z",
+      "end_time": "2018-11-03T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0261",
+      "subject": "Alice Vance #3",
+      "predicate": "works_at",
+      "object": "CERN",
+      "start_time": "2018-11-03T00:00:00Z",
+      "end_time": "2020-02-29T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0262",
+      "subject": "Alice Vance #3",
+      "predicate": "works_at",
+      "object": "ETH Zurich",
+      "start_time": "2020-02-29T00:00:00Z",
+      "end_time": "2021-04-18T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0263",
+      "subject": "Alice Vance #3",
+      "predicate": "works_at",
+      "object": "Max Planck Institute",
+      "start_time": "2021-04-18T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0264",
+      "subject": "Bob Patel #3",
+      "predicate": "lives_in",
+      "object": "Boston",
+      "start_time": "2019-02-01T00:00:00Z",
+      "end_time": "2020-05-26T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0265",
+      "subject": "Bob Patel #3",
+      "predicate": "lives_in",
+      "object": "London",
+      "start_time": "2020-05-26T00:00:00Z",
+      "end_time": "2021-01-28T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0266",
+      "subject": "Bob Patel #3",
+      "predicate": "lives_in",
+      "object": "Zurich",
+      "start_time": "2021-01-28T00:00:00Z",
+      "end_time": "2021-11-28T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0267",
+      "subject": "Bob Patel #3",
+      "predicate": "lives_in",
+      "object": "Singapore",
+      "start_time": "2021-11-28T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.91
+    },
+    {
+      "row_id": "wd_0268",
+      "subject": "CoreDB #3",
+      "predicate": "uses_database",
+      "object": "PostgreSQL 12",
+      "start_time": "2016-03-01T00:00:00Z",
+      "end_time": "2017-02-09T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0269",
+      "subject": "CoreDB #3",
+      "predicate": "uses_database",
+      "object": "PostgreSQL 14",
+      "start_time": "2017-02-09T00:00:00Z",
+      "end_time": "2017-12-06T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0270",
+      "subject": "CoreDB #3",
+      "predicate": "uses_database",
+      "object": "PostgreSQL 16",
+      "start_time": "2017-12-06T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.86
+    },
+    {
+      "row_id": "wd_0271",
+      "subject": "Gateway-1 #3",
+      "predicate": "runs_on_os",
+      "object": "Ubuntu 18.04",
+      "start_time": "2019-05-01T00:00:00Z",
+      "end_time": "2020-07-29T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0272",
+      "subject": "Gateway-1 #3",
+      "predicate": "runs_on_os",
+      "object": "Ubuntu 20.04",
+      "start_time": "2020-07-29T00:00:00Z",
+      "end_time": "2021-12-06T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0273",
+      "subject": "Gateway-1 #3",
+      "predicate": "runs_on_os",
+      "object": "Ubuntu 22.04",
+      "start_time": "2021-12-06T00:00:00Z",
+      "end_time": "2022-11-07T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0274",
+      "subject": "Gateway-1 #3",
+      "predicate": "runs_on_os",
+      "object": "Ubuntu 24.04",
+      "start_time": "2022-11-07T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0275",
+      "subject": "Service-Alpha #3",
+      "predicate": "status",
+      "object": "beta",
+      "start_time": "2019-06-01T00:00:00Z",
+      "end_time": "2020-10-03T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0276",
+      "subject": "Service-Alpha #3",
+      "predicate": "status",
+      "object": "active",
+      "start_time": "2020-10-03T00:00:00Z",
+      "end_time": "2021-07-07T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0277",
+      "subject": "Service-Alpha #3",
+      "predicate": "status",
+      "object": "maintenance",
+      "start_time": "2021-07-07T00:00:00Z",
+      "end_time": "2022-09-12T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0278",
+      "subject": "Service-Alpha #3",
+      "predicate": "status",
+      "object": "retired",
+      "start_time": "2022-09-12T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0279",
+      "subject": "Carol Kim #3",
+      "predicate": "works_at",
+      "object": "Stanford",
+      "start_time": "2016-03-01T00:00:00Z",
+      "end_time": "2017-01-24T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.88
+    },
+    {
+      "row_id": "wd_0280",
+      "subject": "Carol Kim #3",
+      "predicate": "works_at",
+      "object": "Berkeley",
+      "start_time": "2017-01-24T00:00:00Z",
+      "end_time": "2017-10-24T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0281",
+      "subject": "Carol Kim #3",
+      "predicate": "works_at",
+      "object": "DeepMind",
+      "start_time": "2017-10-24T00:00:00Z",
+      "end_time": "2019-02-05T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.95
+    },
+    {
+      "row_id": "wd_0282",
+      "subject": "Carol Kim #3",
+      "predicate": "works_at",
+      "object": "Anthropic",
+      "start_time": "2019-02-05T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.95
+    },
+    {
+      "row_id": "wd_0283",
+      "subject": "Dan Lee #3",
+      "predicate": "lives_in",
+      "object": "Seoul",
+      "start_time": "2016-04-01T00:00:00Z",
+      "end_time": "2016-12-23T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0284",
+      "subject": "Dan Lee #3",
+      "predicate": "lives_in",
+      "object": "Tokyo",
+      "start_time": "2016-12-23T00:00:00Z",
+      "end_time": "2018-01-20T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.95
+    },
+    {
+      "row_id": "wd_0285",
+      "subject": "Dan Lee #3",
+      "predicate": "lives_in",
+      "object": "San Francisco",
+      "start_time": "2018-01-20T00:00:00Z",
+      "end_time": "2019-04-06T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0286",
+      "subject": "Dan Lee #3",
+      "predicate": "lives_in",
+      "object": "Seattle",
+      "start_time": "2019-04-06T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0287",
+      "subject": "EdgeNode-1 #3",
+      "predicate": "has_port",
+      "object": "8000",
+      "start_time": "2016-03-01T00:00:00Z",
+      "end_time": "2017-01-29T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    },
+    {
+      "row_id": "wd_0288",
+      "subject": "EdgeNode-1 #3",
+      "predicate": "has_port",
+      "object": "8080",
+      "start_time": "2017-01-29T00:00:00Z",
+      "end_time": "2018-05-11T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0289",
+      "subject": "EdgeNode-1 #3",
+      "predicate": "has_port",
+      "object": "8443",
+      "start_time": "2018-05-11T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.86
+    },
+    {
+      "row_id": "wd_0290",
+      "subject": "DataLake #3",
+      "predicate": "owned_by",
+      "object": "Analytics Team",
+      "start_time": "2017-03-01T00:00:00Z",
+      "end_time": "2018-04-06T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.93
+    },
+    {
+      "row_id": "wd_0291",
+      "subject": "DataLake #3",
+      "predicate": "owned_by",
+      "object": "Platform Team",
+      "start_time": "2018-04-06T00:00:00Z",
+      "end_time": "2019-02-17T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0292",
+      "subject": "DataLake #3",
+      "predicate": "owned_by",
+      "object": "AI Infra",
+      "start_time": "2019-02-17T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.9
+    },
+    {
+      "row_id": "wd_0293",
+      "subject": "Eve Adams #3",
+      "predicate": "works_at",
+      "object": "Oxford",
+      "start_time": "2016-05-01T00:00:00Z",
+      "end_time": "2017-08-25T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.94
+    },
+    {
+      "row_id": "wd_0294",
+      "subject": "Eve Adams #3",
+      "predicate": "works_at",
+      "object": "Cambridge",
+      "start_time": "2017-08-25T00:00:00Z",
+      "end_time": "2018-08-06T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.89
+    },
+    {
+      "row_id": "wd_0295",
+      "subject": "Eve Adams #3",
+      "predicate": "works_at",
+      "object": "Alan Turing Institute",
+      "start_time": "2018-08-06T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.92
+    },
+    {
+      "row_id": "wd_0296",
+      "subject": "Frank Moore #3",
+      "predicate": "lives_in",
+      "object": "Chicago",
+      "start_time": "2018-02-01T00:00:00Z",
+      "end_time": "2019-01-07T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.91
+    },
+    {
+      "row_id": "wd_0297",
+      "subject": "Frank Moore #3",
+      "predicate": "lives_in",
+      "object": "Austin",
+      "start_time": "2019-01-07T00:00:00Z",
+      "end_time": "2020-02-20T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.91
+    },
+    {
+      "row_id": "wd_0298",
+      "subject": "Frank Moore #3",
+      "predicate": "lives_in",
+      "object": "New York",
+      "start_time": "2020-02-20T00:00:00Z",
+      "end_time": null,
+      "source": "wikidata_snapshot",
+      "confidence": 0.91
+    },
+    {
+      "row_id": "wd_0299",
+      "subject": "API-Hub #3",
+      "predicate": "uses_python_version",
+      "object": "3.9",
+      "start_time": "2018-04-01T00:00:00Z",
+      "end_time": "2019-04-26T00:00:00Z",
+      "source": "wikidata_snapshot",
+      "confidence": 0.87
+    }
+  ]
+}

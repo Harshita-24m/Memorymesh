@@ -1,0 +1,246 @@
+{
+  "version": 1,
+  "graph": {
+    "facts": [
+      {
+        "id": "728436f3-415f-4c2b-b4ad-bcda8c92d3ae",
+        "subject": "Caroline",
+        "predicate": "joined",
+        "object": "mentorship program for LGBTQ youth - it's really rewarding to help the community",
+        "valid_from": "2023-07-17T14:31:00Z",
+        "valid_to": null,
+        "recorded_at": "2026-12-08T13:22:59.288698Z",
+        "confidence": 0.75,
+        "context": {
+          "dataset": "locomo",
+          "conversation_id": "conv-26",
+          "session_id": "session_9",
+          "speaker": "caroline",
+          "dialogue_id": "d9:2"
+        },
+        "source": {
+          "name": "locomo:conv-26:session_9:D9:2",
+          "type": "forum",
+          "timestamp": "2023-07-17T14:31:00Z"
+        },
+        "status": "CURRENT",
+        "supersedes": null,
+        "superseded_by": null,
+        "version": 1,
+        "raw_text": "Caroline joined a mentorship program for LGBTQ youth - it's really rewarding to help the community.",
+        "corroborating_sources": [
+          {
+            "name": "locomo:conv-26:session_9:D9:2",
+            "type": "forum",
+            "timestamp": "2023-07-17T14:31:00Z"
+          }
+        ],
+        "corroboration_count": 1,
+        "review_reason": null,
+        "intent_historical": false,
+        "intent_supersedes": false
+      },
+      {
+        "id": "5df2cdc2-dfc7-4fb1-bd64-de541a2df21e",
+        "subject": "Caroline",
+        "predicate": "joined",
+        "object": "new LGBTQ activist group last Tues",
+        "valid_from": "2023-07-20T20:56:00Z",
+        "valid_to": null,
+        "recorded_at": "2026-12-08T13:22:59.424380Z",
+        "confidence": 0.75,
+        "context": {
+          "dataset": "locomo",
+          "conversation_id": "conv-26",
+          "session_id": "session_10",
+          "speaker": "caroline",
+          "dialogue_id": "d10:3"
+        },
+        "source": {
+          "name": "locomo:conv-26:session_10:D10:3",
+          "type": "forum",
+          "timestamp": "2023-07-20T20:56:00Z"
+        },
+        "status": "CURRENT",
+        "supersedes": null,
+        "superseded_by": null,
+        "version": 1,
+        "raw_text": "Caroline just joined a new LGBTQ activist group last Tues",
+        "corroborating_sources": [
+          {
+            "name": "locomo:conv-26:session_10:D10:3",
+            "type": "forum",
+            "timestamp": "2023-07-20T20:56:00Z"
+          }
+        ],
+        "corroboration_count": 1,
+        "review_reason": null,
+        "intent_historical": false,
+        "intent_supersedes": false
+      }
+    ],
+    "extra_edges": []
+  },
+  "provenance": [
+    {
+      "event_id": "acc4b2a6-89dc-46f5-a347-8f728692ed17",
+      "timestamp": "2026-12-08T13:22:59.421561Z",
+      "action": "COEXIST",
+      "fact_id": "728436f3-415f-4c2b-b4ad-bcda8c92d3ae",
+      "target_fact_id": null,
+      "actor": "locomo:conv-26:session_9:D9:2",
+      "source_type": "forum",
+      "before_state": null,
+      "after_state": {
+        "id": "728436f3-415f-4c2b-b4ad-bcda8c92d3ae",
+        "subject": "Caroline",
+        "predicate": "joined",
+        "object": "mentorship program for LGBTQ youth - it's really rewarding to help the community",
+        "valid_from": "2023-07-17T14:31:00Z",
+        "valid_to": null,
+        "recorded_at": "2026-12-08T13:22:59.288698Z",
+        "confidence": 0.75,
+        "context": {
+          "dataset": "locomo",
+          "conversation_id": "conv-26",
+          "session_id": "session_9",
+          "speaker": "caroline",
+          "dialogue_id": "d9:2"
+        },
+        "source": {
+          "name": "locomo:conv-26:session_9:D9:2",
+          "type": "forum",
+          "timestamp": "2023-07-17T14:31:00Z"
+        },
+        "status": "CURRENT",
+        "supersedes": null,
+        "superseded_by": null,
+        "version": 1,
+        "raw_text": "Caroline joined a mentorship program for LGBTQ youth - it's really rewarding to help the community.",
+        "corroborating_sources": [
+          {
+            "name": "locomo:conv-26:session_9:D9:2",
+            "type": "forum",
+            "timestamp": "2023-07-17T14:31:00Z"
+          }
+        ],
+        "corroboration_count": 1,
+        "review_reason": null,
+        "intent_historical": false,
+        "intent_supersedes": false
+      },
+      "reason": "No conflicting facts found; stored as current memory.",
+      "details": {
+        "score_breakdown": null,
+        "conflict_type": "NONE"
+      }
+    },
+    {
+      "event_id": "63cc5939-ad45-4eab-8a41-c64383480a81",
+      "timestamp": "2026-12-08T13:22:59.579656Z",
+      "action": "COEXIST",
+      "fact_id": "5df2cdc2-dfc7-4fb1-bd64-de541a2df21e",
+      "target_fact_id": "728436f3-415f-4c2b-b4ad-bcda8c92d3ae",
+      "actor": "locomo:conv-26:session_10:D10:3",
+      "source_type": "forum",
+      "before_state": {
+        "id": "728436f3-415f-4c2b-b4ad-bcda8c92d3ae",
+        "subject": "Caroline",
+        "predicate": "joined",
+        "object": "mentorship program for LGBTQ youth - it's really rewarding to help the community",
+        "valid_from": "2023-07-17T14:31:00Z",
+        "valid_to": null,
+        "recorded_at": "2026-12-08T13:22:59.288698Z",
+        "confidence": 0.75,
+        "context": {
+          "dataset": "locomo",
+          "conversation_id": "conv-26",
+          "session_id": "session_9",
+          "speaker": "caroline",
+          "dialogue_id": "d9:2"
+        },
+        "source": {
+          "name": "locomo:conv-26:session_9:D9:2",
+          "type": "forum",
+          "timestamp": "2023-07-17T14:31:00Z"
+        },
+        "status": "CURRENT",
+        "supersedes": null,
+        "superseded_by": null,
+        "version": 1,
+        "raw_text": "Caroline joined a mentorship program for LGBTQ youth - it's really rewarding to help the community.",
+        "corroborating_sources": [
+          {
+            "name": "locomo:conv-26:session_9:D9:2",
+            "type": "forum",
+            "timestamp": "2023-07-17T14:31:00Z"
+          }
+        ],
+        "corroboration_count": 1,
+        "review_reason": null,
+        "intent_historical": false,
+        "intent_supersedes": false
+      },
+      "after_state": {
+        "id": "5df2cdc2-dfc7-4fb1-bd64-de541a2df21e",
+        "subject": "Caroline",
+        "predicate": "joined",
+        "object": "new LGBTQ activist group last Tues",
+        "valid_from": "2023-07-20T20:56:00Z",
+        "valid_to": null,
+        "recorded_at": "2026-12-08T13:22:59.424380Z",
+        "confidence": 0.75,
+        "context": {
+          "dataset": "locomo",
+          "conversation_id": "conv-26",
+          "session_id": "session_10",
+          "speaker": "caroline",
+          "dialogue_id": "d10:3"
+        },
+        "source": {
+          "name": "locomo:conv-26:session_10:D10:3",
+          "type": "forum",
+          "timestamp": "2023-07-20T20:56:00Z"
+        },
+        "status": "CURRENT",
+        "supersedes": null,
+        "superseded_by": null,
+        "version": 1,
+        "raw_text": "Caroline just joined a new LGBTQ activist group last Tues",
+        "corroborating_sources": [
+          {
+            "name": "locomo:conv-26:session_10:D10:3",
+            "type": "forum",
+            "timestamp": "2023-07-20T20:56:00Z"
+          }
+        ],
+        "corroboration_count": 1,
+        "review_reason": null,
+        "intent_historical": false,
+        "intent_supersedes": false
+      },
+      "reason": "Context isolation allows 'new LGBTQ activist group last Tues' to coexist with 'mentorship program for LGBTQ youth - it's really rewarding to help the community' (contexts: {'dataset': 'locomo', 'conversation_id': 'conv-26', 'session_id': 'session_10', 'speaker': 'caroline', 'dialogue_id': 'd10:3'} vs {'dataset': 'locomo', 'conversation_id': 'conv-26', 'session_id': 'session_9', 'speaker': 'caroline', 'dialogue_id': 'd9:2'}).",
+      "details": {
+        "score_breakdown": null,
+        "conflict_type": "CONTEXTUAL"
+      }
+    }
+  ],
+  "trust": {
+    "type_trust": {
+      "system": 0.95,
+      "doc": 0.9,
+      "email": 0.8,
+      "slack": 0.75,
+      "user": 0.7,
+      "forum": 0.25
+    },
+    "source_overrides": {}
+  },
+  "weights": {
+    "recency": 0.4,
+    "trust": 0.3,
+    "confidence": 0.2,
+    "corroboration": 0.1
+  }
+}
